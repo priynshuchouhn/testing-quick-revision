@@ -1,0 +1,44 @@
+# Testing Quick Revision
+
+> Interactive software testing revision for SDE-1 to SDE-2: 20 topics from JUnit and Mockito to integration, contract, flaky and load tests, 120 interview questions, flashcards and quizzes.
+
+- URL: https://priynshuchouhn.github.io/testing-quick-revision/
+- Author: Priyanshu Chouhan
+- Free to use, no sign-up. Progress is saved in the visitor's browser.
+
+## Topics
+
+- [Why Test & the Test Pyramid](https://priynshuchouhn.github.io/testing-quick-revision/#why): Kinds of tests, how many of each, and what they cost.
+- [What Makes a Good Test](https://priynshuchouhn.github.io/testing-quick-revision/#good): FIRST, arrange-act-assert, names, and testing behaviour.
+- [Choosing Test Cases](https://priynshuchouhn.github.io/testing-quick-revision/#cases): Boundaries, groups, decision tables. How to find the cases that matter.
+- [Test Doubles: Stub, Fake, Mock, Spy](https://priynshuchouhn.github.io/testing-quick-revision/#doubles): Five kinds of stand-in, and when each one is right.
+- [JUnit: Beyond the Basics](https://priynshuchouhn.github.io/testing-quick-revision/#junitdeep): Grouped asserts, method sources, nested tests and your own extension.
+- [Mockito: Matchers, Answers & Mistakes](https://priynshuchouhn.github.io/testing-quick-revision/#mockitodeep): The errors you will meet, and what they mean.
+- [Code That Is Easy to Test](https://priynshuchouhn.github.io/testing-quick-revision/#testable): Pass things in, separate thinking from doing, control time.
+- [TDD & BDD](https://priynshuchouhn.github.io/testing-quick-revision/#tdd): Red, green, refactor, with a small worked example.
+- [Integration Tests & Testcontainers](https://priynshuchouhn.github.io/testing-quick-revision/#integration): Real database, real broker, and a stand-in for other companies’ APIs.
+- [API Testing](https://priynshuchouhn.github.io/testing-quick-revision/#apitests): What to check for each endpoint, beyond “it returns 200”.
+- [Contract Tests Between Services](https://priynshuchouhn.github.io/testing-quick-revision/#contracts): Find a broken API before it is released, without starting everything.
+- [Testing Async, Threads & Kafka](https://priynshuchouhn.github.io/testing-quick-revision/#asynctests): No sleeping. Wait for a condition, and force the race to happen.
+- [End-to-End & UI Tests](https://priynshuchouhn.github.io/testing-quick-revision/#e2e): A few important paths, stable selectors, and Selenium or Playwright.
+- [Flaky Tests](https://priynshuchouhn.github.io/testing-quick-revision/#flaky): Green, red, green without a change. Causes and cures.
+- [Coverage & Mutation Testing](https://priynshuchouhn.github.io/testing-quick-revision/#coverage): What the percentage says, and what it hides.
+- [Performance & Load Testing](https://priynshuchouhn.github.io/testing-quick-revision/#load): Load, stress, spike, soak, and reading p99 correctly.
+- [Smoke, Sanity, Regression & More](https://priynshuchouhn.github.io/testing-quick-revision/#types): The names of tests, and the life of a bug.
+- [Tests in the CI Pipeline](https://priynshuchouhn.github.io/testing-quick-revision/#pipeline): What runs when, quality gates, and releasing with little risk.
+- [Old Code Without Tests](https://priynshuchouhn.github.io/testing-quick-revision/#legacy): How to change it without fear.
+- [“How Would You Test This?”](https://priynshuchouhn.github.io/testing-quick-revision/#scenarios): Classic questions with an order you can always use.
+
+## Related pages
+
+- [Operating Systems Quick Revision](https://priynshuchouhn.github.io/os-quick-revision/): Interactive operating systems revision for SDE-1 to SDE-2.
+- [Computer Networks Quick Revision](https://priynshuchouhn.github.io/networks-quick-revision/): Interactive computer networks revision for SDE-1 to SDE-2.
+- [DBMS Quick Revision](https://priynshuchouhn.github.io/dbms-quick-revision/): Interactive DBMS revision for SDE-1 to SDE-2.
+- [HR & Behavioural Quick Revision](https://priynshuchouhn.github.io/hr-quick-revision/): Interactive HR and behavioural interview prep for SDE-1 to SDE-2.
+- [Microservices, Kafka & Redis Quick Revision](https://priynshuchouhn.github.io/microservices-quick-revision/): Interactive microservices, Kafka and Redis revision for SDE-1 to SDE-2.
+- [Java Quick Revision](https://priynshuchouhn.github.io/java-quick-revision/): Java revision guide: collections, threads, JVM.
+- [Spring Boot Quick Revision](https://priynshuchouhn.github.io/spring-boot-quick-revision/): Spring Boot revision guide with annotations.
+- [HLD Quick Revision](https://priynshuchouhn.github.io/hld-quick-revision/): System design revision guide with design problems.
+- [LLD Quick Revision](https://priynshuchouhn.github.io/lld-quick-revision/): Low-level design guide with worked Java designs.
+- [SQL Quick Revision](https://priynshuchouhn.github.io/sql-quick-revision/): SQL revision guide with runnable queries.
+- [DSA Quick Revision](https://priynshuchouhn.github.io/dsa-quick-revision/): Data structures and algorithms revision guide.

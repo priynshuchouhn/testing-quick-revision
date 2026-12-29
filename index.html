@@ -1,0 +1,1882 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Testing Quick Revision</title>
+<!-- seo:start (search engines, link previews and AI assistants; nothing here is shown on the page) -->
+<meta name="description" content="Interactive software testing revision for SDE-1 to SDE-2: 20 topics from JUnit and Mockito to integration, contract, flaky and load tests, 120 interview questions, flashcards and quizzes.">
+<meta name="author" content="Priyanshu Chouhan">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://priynshuchouhn.github.io/testing-quick-revision/">
+<meta name="theme-color" content="#1c4fd1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Revision guides by Priyanshu Chouhan">
+<meta property="og:title" content="Testing Quick Revision">
+<meta property="og:description" content="Interactive software testing revision for SDE-1 to SDE-2: 20 topics from JUnit and Mockito to integration, contract, flaky and load tests, 120 interview questions, flashcards and quizzes.">
+<meta property="og:url" content="https://priynshuchouhn.github.io/testing-quick-revision/">
+<meta property="og:image" content="https://priynshuchouhn.github.io/testing-quick-revision/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Testing Quick Revision: 20 topics, 120 interview Q&amp;As, 22 code samples">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Testing Quick Revision">
+<meta name="twitter:description" content="Interactive software testing revision for SDE-1 to SDE-2: 20 topics from JUnit and Mockito to integration, contract, flaky and load tests, 120 interview questions, flashcards and quizzes.">
+<meta name="twitter:image" content="https://priynshuchouhn.github.io/testing-quick-revision/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["WebPage","LearningResource"],"@id":"https://priynshuchouhn.github.io/testing-quick-revision/#page","url":"https://priynshuchouhn.github.io/testing-quick-revision/","name":"Testing Quick Revision","description":"Interactive software testing revision for SDE-1 to SDE-2: 20 topics from JUnit and Mockito to integration, contract, flaky and load tests, 120 interview questions, flashcards and quizzes.","inLanguage":"en","isAccessibleForFree":true,"learningResourceType":"Revision guide","educationalLevel":"Beginner to intermediate","audience":{"@type":"EducationalAudience","educationalRole":"student"},"about":["Software testing","JUnit","Mockito","Integration testing","Test automation","Interview preparation"],"teaches":["Why Test & the Test Pyramid","What Makes a Good Test","Choosing Test Cases","Test Doubles: Stub, Fake, Mock, Spy","JUnit: Beyond the Basics","Mockito: Matchers, Answers & Mistakes","Code That Is Easy to Test","TDD & BDD","Integration Tests & Testcontainers","API Testing","Contract Tests Between Services","Testing Async, Threads & Kafka","End-to-End & UI Tests","Flaky Tests","Coverage & Mutation Testing","Performance & Load Testing","Smoke, Sanity, Regression & More","Tests in the CI Pipeline","Old Code Without Tests","“How Would You Test This?”"],"author":{"@type":"Person","name":"Priyanshu Chouhan","url":"https://priynshuchouhn.github.io/"},"publisher":{"@type":"Person","name":"Priyanshu Chouhan","url":"https://priynshuchouhn.github.io/"},"dateModified":"2026-12-29","image":"https://priynshuchouhn.github.io/testing-quick-revision/og.png","mainEntity":{"@id":"https://priynshuchouhn.github.io/testing-quick-revision/#list"},"relatedLink":["https://priynshuchouhn.github.io/os-quick-revision/","https://priynshuchouhn.github.io/networks-quick-revision/","https://priynshuchouhn.github.io/dbms-quick-revision/","https://priynshuchouhn.github.io/hr-quick-revision/","https://priynshuchouhn.github.io/microservices-quick-revision/","https://priynshuchouhn.github.io/java-quick-revision/","https://priynshuchouhn.github.io/spring-boot-quick-revision/","https://priynshuchouhn.github.io/hld-quick-revision/","https://priynshuchouhn.github.io/lld-quick-revision/","https://priynshuchouhn.github.io/sql-quick-revision/","https://priynshuchouhn.github.io/dsa-quick-revision/"],"isPartOf":{"@type":"WebSite","@id":"https://priynshuchouhn.github.io/#site","url":"https://priynshuchouhn.github.io/","name":"Priyanshu Chouhan"}},{"@type":"ItemList","@id":"https://priynshuchouhn.github.io/testing-quick-revision/#list","name":"Topics","numberOfItems":20,"itemListElement":[{"@type":"ListItem","position":1,"name":"Why Test & the Test Pyramid","url":"https://priynshuchouhn.github.io/testing-quick-revision/#why","description":"Kinds of tests, how many of each, and what they cost."},{"@type":"ListItem","position":2,"name":"What Makes a Good Test","url":"https://priynshuchouhn.github.io/testing-quick-revision/#good","description":"FIRST, arrange-act-assert, names, and testing behaviour."},{"@type":"ListItem","position":3,"name":"Choosing Test Cases","url":"https://priynshuchouhn.github.io/testing-quick-revision/#cases","description":"Boundaries, groups, decision tables. How to find the cases that matter."},{"@type":"ListItem","position":4,"name":"Test Doubles: Stub, Fake, Mock, Spy","url":"https://priynshuchouhn.github.io/testing-quick-revision/#doubles","description":"Five kinds of stand-in, and when each one is right."},{"@type":"ListItem","position":5,"name":"JUnit: Beyond the Basics","url":"https://priynshuchouhn.github.io/testing-quick-revision/#junitdeep","description":"Grouped asserts, method sources, nested tests and your own extension."},{"@type":"ListItem","position":6,"name":"Mockito: Matchers, Answers & Mistakes","url":"https://priynshuchouhn.github.io/testing-quick-revision/#mockitodeep","description":"The errors you will meet, and what they mean."},{"@type":"ListItem","position":7,"name":"Code That Is Easy to Test","url":"https://priynshuchouhn.github.io/testing-quick-revision/#testable","description":"Pass things in, separate thinking from doing, control time."},{"@type":"ListItem","position":8,"name":"TDD & BDD","url":"https://priynshuchouhn.github.io/testing-quick-revision/#tdd","description":"Red, green, refactor, with a small worked example."},{"@type":"ListItem","position":9,"name":"Integration Tests & Testcontainers","url":"https://priynshuchouhn.github.io/testing-quick-revision/#integration","description":"Real database, real broker, and a stand-in for other companies’ APIs."},{"@type":"ListItem","position":10,"name":"API Testing","url":"https://priynshuchouhn.github.io/testing-quick-revision/#apitests","description":"What to check for each endpoint, beyond “it returns 200”."},{"@type":"ListItem","position":11,"name":"Contract Tests Between Services","url":"https://priynshuchouhn.github.io/testing-quick-revision/#contracts","description":"Find a broken API before it is released, without starting everything."},{"@type":"ListItem","position":12,"name":"Testing Async, Threads & Kafka","url":"https://priynshuchouhn.github.io/testing-quick-revision/#asynctests","description":"No sleeping. Wait for a condition, and force the race to happen."},{"@type":"ListItem","position":13,"name":"End-to-End & UI Tests","url":"https://priynshuchouhn.github.io/testing-quick-revision/#e2e","description":"A few important paths, stable selectors, and Selenium or Playwright."},{"@type":"ListItem","position":14,"name":"Flaky Tests","url":"https://priynshuchouhn.github.io/testing-quick-revision/#flaky","description":"Green, red, green without a change. Causes and cures."},{"@type":"ListItem","position":15,"name":"Coverage & Mutation Testing","url":"https://priynshuchouhn.github.io/testing-quick-revision/#coverage","description":"What the percentage says, and what it hides."},{"@type":"ListItem","position":16,"name":"Performance & Load Testing","url":"https://priynshuchouhn.github.io/testing-quick-revision/#load","description":"Load, stress, spike, soak, and reading p99 correctly."},{"@type":"ListItem","position":17,"name":"Smoke, Sanity, Regression & More","url":"https://priynshuchouhn.github.io/testing-quick-revision/#types","description":"The names of tests, and the life of a bug."},{"@type":"ListItem","position":18,"name":"Tests in the CI Pipeline","url":"https://priynshuchouhn.github.io/testing-quick-revision/#pipeline","description":"What runs when, quality gates, and releasing with little risk."},{"@type":"ListItem","position":19,"name":"Old Code Without Tests","url":"https://priynshuchouhn.github.io/testing-quick-revision/#legacy","description":"How to change it without fear."},{"@type":"ListItem","position":20,"name":"“How Would You Test This?”","url":"https://priynshuchouhn.github.io/testing-quick-revision/#scenarios","description":"Classic questions with an order you can always use."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://priynshuchouhn.github.io/"},{"@type":"ListItem","position":2,"name":"Testing Quick Revision","item":"https://priynshuchouhn.github.io/testing-quick-revision/"}]}]}</script>
+<!-- seo:end -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;650;750&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: light;
+    --paper: #ffffff; --wash: #eef3fb; --line: #d3dcea; --ink: #14203a; --soft: #52607a;
+    --blue: #1c4fd1; --on-blue: #ffffff; --marker: #ffe14d;
+    --easy: #17704a; --medium: #8a5300; --hard: #b3263a;
+    --L: 45%; --on-c: #ffffff; --h: 222;
+    --shadow: 0 1px 2px rgba(20,32,58,.07), 0 6px 16px rgba(20,32,58,.07);
+    --sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
+    --mono: "JetBrains Mono", Menlo, Consolas, monospace;
+  }
+  :root[data-theme=dark] {
+    color-scheme: dark;
+    --paper: #10182a; --wash: #0b1220; --line: #2e3c59; --ink: #e8edf7; --soft: #a5b2cb;
+    --blue: #8fb2ff; --on-blue: #10182a; --marker: #f5d53c;
+    --easy: #6fd3a3; --medium: #f0bd6a; --hard: #ff95a2;
+    --L: 66%; --on-c: #10182a;
+    --shadow: 0 1px 2px rgba(0,0,0,.35), 0 8px 20px rgba(0,0,0,.3);
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body { margin: 0; display: flex; flex-direction: column; height: 100dvh; overflow: hidden;
+         background: var(--wash); color: var(--ink); font: 400 14.5px/1.5 var(--sans); }
+  button, input, select { font: inherit; color: inherit; }
+  :focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+  .hue { --c: hsl(var(--h) 62% var(--L)); }
+
+  /* ---------- top bar ---------- */
+  .top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 12px 20px;
+         background: var(--paper); border-bottom: 1px solid var(--line); z-index: 5; }
+  .brand { cursor: pointer; }
+  .brand h1 { margin: 0; font-size: 19px; font-weight: 750; letter-spacing: -.01em; }
+  .brand h1 mark { background: var(--marker); color: #14203a; padding: 0 .2em; border-radius: 3px; }
+  .brand p { margin: 1px 0 0; color: var(--soft); font-size: 12.5px; }
+  .search { position: relative; flex: 1 1 220px; max-width: 340px; }
+  .search input { width: 100%; padding: 9px 34px 9px 14px; border: 1.5px solid var(--line);
+         border-radius: 999px; background: var(--wash); transition: border-color .15s, box-shadow .15s; }
+  .search input:focus { outline: 0; border-color: var(--blue);
+         box-shadow: 0 0 0 4px color-mix(in srgb, var(--blue) 18%, transparent); }
+  .search kbd { position: absolute; right: 12px; top: 50%; translate: 0 -50%; font: 500 11px var(--mono);
+         color: var(--soft); border: 1px solid var(--line); border-radius: 5px; padding: 0 5px; pointer-events: none; }
+  .search input:focus + kbd, .search input:not(:placeholder-shown) + kbd { display: none; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn { padding: 8px 14px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--paper);
+         cursor: pointer; font-weight: 500; white-space: nowrap; text-decoration: none; color: inherit;
+         transition: transform .12s, border-color .15s, background .15s; }
+  .btn:hover { border-color: var(--blue); transform: translateY(-1px); }
+  .btn:active { transform: scale(.96); }
+  .btn.primary, .btn.on { background: var(--blue); border-color: var(--blue); color: var(--on-blue); font-weight: 650; }
+  .btn.icon { width: 38px; padding: 8px 0; text-align: center; }
+  .meters { display: flex; align-items: center; gap: 14px; margin-left: auto; }
+  .meter { min-width: 118px; font-size: 12px; color: var(--soft); }
+  .meter b { color: var(--ink); font: 700 12px var(--mono); float: right; }
+  .meter i { display: block; clear: both; height: 6px; margin-top: 5px; border-radius: 6px; background: var(--line); overflow: hidden; }
+  .meter i::after { content: ""; display: block; height: 100%; width: var(--w, 0%); border-radius: 6px;
+         background: var(--fill, var(--blue)); transition: width .5s cubic-bezier(.2,.8,.3,1); }
+  .best { font: 700 12px var(--mono); padding: 5px 10px; border-radius: 999px; background: var(--wash); white-space: nowrap; }
+
+  /* ---------- layout ---------- */
+  .shell { flex: 1; min-height: 0; display: flex; }
+  #side { flex: none; width: 250px; overflow: auto; padding: 14px 10px 30px; background: var(--paper); border-right: 1px solid var(--line); }
+  #side a { display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 10px; color: inherit;
+            text-decoration: none; font-weight: 500; }
+  #side a:hover { background: var(--wash); }
+  #side a.on { background: color-mix(in srgb, var(--c, var(--blue)) 14%, var(--paper)); font-weight: 650; }
+  #side .no { flex: none; width: 26px; height: 22px; display: grid; place-items: center; border-radius: 7px;
+              font: 700 11px var(--mono); background: var(--c, var(--ink)); color: var(--on-c); }
+  #side a.plain .no { background: var(--wash); color: var(--soft); }
+  #side .tk { margin-left: auto; color: var(--easy); font-weight: 700; visibility: hidden; }
+  #side a.done .tk { visibility: visible; }
+  #side hr { border: 0; border-top: 1px solid var(--line); margin: 8px 6px; }
+  #stage { flex: 1; min-width: 0; overflow: auto; overflow-anchor: none; padding: 22px 28px 80px;
+           background: radial-gradient(circle, var(--line) 1.1px, transparent 1.3px) 0 0 / 22px 22px local, var(--wash); }
+  .wrap { max-width: 900px; margin: 0 auto; }
+  .tip { margin: 0 0 16px; color: var(--soft); font-size: 13.5px; }
+  .tip b { color: var(--ink); font-weight: 650; }
+  h2.view { margin: 0 0 4px; font-size: 24px; font-weight: 750; letter-spacing: -.01em; }
+
+  /* ---------- home grid ---------- */
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(205px, 1fr)); gap: 12px; }
+  .tile { position: relative; display: flex; flex-direction: column; gap: 6px; min-height: 132px; padding: 14px 14px 16px;
+          border-radius: 16px; background: var(--c); color: var(--on-c); text-decoration: none; overflow: hidden;
+          box-shadow: var(--shadow); transition: transform .14s, box-shadow .14s; animation: pop .32s cubic-bezier(.2,.8,.3,1) both;
+          animation-delay: calc(var(--i) * 18ms); }
+  @keyframes pop { from { opacity: 0; transform: translateY(10px) scale(.97); } }
+  .tile:hover { transform: translateY(-3px); box-shadow: 0 0 0 4px color-mix(in srgb, var(--c) 25%, transparent), var(--shadow); }
+  .tile:active { transform: scale(.98); }
+  .tile .no { font: 700 11px var(--mono); opacity: .75; }
+  .tile .t { font-size: 17px; font-weight: 750; line-height: 1.2; padding-right: 26px; }
+  .tile .gist { font-size: 12.5px; line-height: 1.35; opacity: .9; flex: 1; }
+  .tile .meta { font: 500 11px var(--mono); opacity: .85; }
+  .tile.done { background: color-mix(in srgb, var(--c) 72%, var(--paper)); }
+  .tick { position: absolute; top: 10px; right: 10px; width: 26px; height: 26px; padding: 0; border-radius: 50%;
+          border: 2px solid color-mix(in srgb, var(--on-c) 55%, transparent); background: transparent; color: transparent;
+          cursor: pointer; font: 700 13px/1 var(--sans); transition: transform .15s, background .15s; z-index: 1; }
+  .tick:hover { transform: scale(1.15); color: var(--on-c); }
+  .done > .tick { background: var(--on-c); border-color: var(--on-c); color: var(--c); }
+
+  /* ---------- topic page ---------- */
+  .back { display: none; }
+  .hero { position: relative; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 18px; padding: 20px 22px;
+          border-radius: 20px; background: var(--c); color: var(--on-c); box-shadow: var(--shadow); }
+  .hero .txt { flex: 1 1 320px; min-width: 0; }
+  .hero .no { font: 700 12px var(--mono); opacity: .8; letter-spacing: .06em; text-transform: uppercase; }
+  .hero h2 { margin: 2px 0 6px; font-size: 30px; font-weight: 750; line-height: 1.1; letter-spacing: -.015em; }
+  .hero p { margin: 0; font-size: 15px; opacity: .95; max-width: 56ch; }
+  .hero .acts { display: flex; flex-wrap: wrap; gap: 8px; }
+  .hero .btn { background: color-mix(in srgb, var(--on-c) 14%, transparent); border-color: transparent; color: var(--on-c); font-weight: 650; }
+  .hero .btn:hover { background: color-mix(in srgb, var(--on-c) 24%, transparent); }
+  .hero .btn.is { background: var(--on-c); color: var(--c); }
+  .chips { position: sticky; top: -22px; z-index: 3; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
+           margin: 12px -6px 0; padding: 8px 6px; background: color-mix(in srgb, var(--wash) 88%, transparent); backdrop-filter: blur(6px); }
+  .chips::-webkit-scrollbar { display: none; }
+  .chips button { flex: none; padding: 6px 12px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--paper);
+           cursor: pointer; font-size: 13px; font-weight: 500; transition: background .15s, border-color .15s; }
+  .chips button:hover { border-color: var(--c); }
+  .chips button.on { background: var(--c); border-color: var(--c); color: var(--on-c); font-weight: 650; }
+  .sec { margin-top: 12px; padding: 18px 20px 20px; border-radius: 16px; background: var(--paper); border: 1.5px solid var(--line);
+         scroll-margin-top: 44px; transition: box-shadow .3s; }
+  .sec.flash { box-shadow: 0 0 0 4px color-mix(in srgb, var(--c) 35%, transparent); }
+  .sec > h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; font-size: 17px; font-weight: 750; }
+  .sec > h3 span { flex: none; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 8px;
+         font: 700 11px var(--mono); background: color-mix(in srgb, var(--c) 16%, var(--paper)); color: var(--c); }
+  .sec h4 { margin: 18px 0 8px; font-size: 15px; font-weight: 750; }
+  .sec p { margin: 0 0 10px; }
+  .sec > :last-child, .pat > :last-child { margin-bottom: 0; }
+  .sec ul, .sec ol { margin: 0 0 10px; padding-left: 22px; }
+  .sec li { margin: 3px 0; }
+  .sec li::marker { color: var(--c); font-weight: 700; }
+  .sec code, .hit code { font: 500 .9em var(--mono); padding: 1px 5px; border-radius: 6px; background: var(--wash); border: 1px solid var(--line); }
+  .note { padding: 10px 14px; border-radius: 12px; border-left: 4px solid var(--marker); background: color-mix(in srgb, var(--marker) 16%, var(--paper)); }
+  .facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 10px; }
+  .facts span { display: inline-flex; align-items: center; gap: 8px; padding: 4px 6px 4px 12px; border-radius: 999px;
+         background: var(--wash); border: 1px solid var(--line); font-size: 13px; color: var(--soft); }
+
+  .nav2 { display: flex; gap: 10px; margin-top: 16px; }
+  .nav2 a { flex: 1; display: flex; flex-direction: column; gap: 2px; padding: 12px 16px; border-radius: 14px; background: var(--paper);
+         border: 1.5px solid var(--line); text-decoration: none; color: inherit; font-weight: 650; transition: border-color .15s, transform .12s; }
+  .nav2 a:hover { border-color: var(--blue); transform: translateY(-2px); }
+  .nav2 a small { font: 500 11px var(--mono); color: var(--soft); text-transform: uppercase; letter-spacing: .06em; }
+  .nav2 a.next { text-align: right; }
+  .credit { margin: 26px 0 0; text-align: center; color: var(--soft); font-size: 12.5px; }
+
+  /* complexity pills */
+  .cx { display: inline-block; font: 700 12px var(--mono); padding: 3px 9px; border-radius: 999px; white-space: nowrap;
+        color: var(--k); background: color-mix(in srgb, var(--k) 13%, var(--paper)); transition: filter .25s; }
+  .cx.wrapok { white-space: normal; border-radius: 12px; }
+  .c1 { --k: var(--easy); } .clog { --k: var(--blue); } .cn { --k: var(--soft); } .cnlog { --k: var(--medium); } .cbad { --k: var(--hard); }
+  body.recall .hid { cursor: pointer; }
+  body.recall .hid:not(.shown) { filter: blur(7px); user-select: none; -webkit-user-select: none; }
+  body.recall .hid.shown { animation: reveal .3s; }
+  @keyframes reveal { from { transform: scale(.94); } 60% { transform: scale(1.03); } }
+
+  /* tables */
+  .tbl { overflow-x: auto; margin: 0 0 10px; border: 1px solid var(--line); border-radius: 12px; }
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font: 500 11px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--soft);
+       padding: 9px 12px; background: var(--wash); white-space: nowrap; }
+  td { padding: 9px 12px; border-top: 1px solid var(--line); vertical-align: middle; }
+  td:first-child { font-weight: 650; }
+  td code { white-space: pre-wrap; word-break: break-word; }
+  tbody tr:hover { background: color-mix(in srgb, var(--c, var(--blue)) 5%, transparent); }
+
+  /* code */
+  .code { margin: 0 0 10px; border-radius: 12px; overflow: hidden; background: #0d1322; color: #e6ebf5; }
+  .code figcaption { display: flex; align-items: center; gap: 10px; padding: 7px 8px 7px 14px; background: #161e33;
+        font: 500 11px var(--mono); letter-spacing: .05em; text-transform: uppercase; color: #9fb0d0; }
+  .code figcaption button { margin-left: auto; padding: 3px 10px; border: 1px solid #334164; border-radius: 999px; background: none;
+        color: #cdd8ee; cursor: pointer; font: 500 11px var(--mono); }
+  .code figcaption button:hover { border-color: #8fb2ff; }
+  .code pre { margin: 0; padding: 14px 16px; overflow-x: auto; font: 500 13px/1.6 var(--mono); tab-size: 4; }
+  .code i, td code i { font-style: normal; } td code { display: inline-block; max-width: 100%; }
+  td code .k { color: var(--blue); } td code .t { color: var(--hard); } td code .n { color: var(--medium); } td code .s { color: var(--easy); } td code .c { color: var(--soft); }
+  .code .k { color: #82aaff; } .code .t { color: #ff8fa3; } .code .n { color: #f7a072; } .code .s { color: #a8dba8; } .code .c { color: #7d8aa5; }
+
+  /* pattern cards + terms */
+  .pat { margin: 0 0 12px; padding: 14px 16px; border-radius: 14px; border: 1.5px solid color-mix(in srgb, var(--c) 45%, var(--line));
+         background: color-mix(in srgb, var(--c) 5%, var(--paper)); }
+  .pat h4 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 8px; font-size: 15.5px; }
+  .pat h4 small { font: 500 11.5px var(--mono); padding: 2px 9px; border-radius: 999px; color: var(--c);
+         background: color-mix(in srgb, var(--c) 14%, var(--paper)); }
+  .use { display: flex; gap: 8px; align-items: baseline; }
+  .use b { flex: none; font: 700 10.5px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--c); }
+  dl.terms { display: grid; grid-template-columns: minmax(120px, max-content) 1fr; gap: 0; margin: 0 0 10px;
+         border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  dl.terms dt, dl.terms dd { margin: 0; padding: 9px 12px; border-top: 1px solid var(--line); }
+  dl.terms dt { font-weight: 650; background: color-mix(in srgb, var(--c) 7%, var(--paper)); }
+  dl.terms dt:first-of-type, dl.terms dt:first-of-type + dd { border-top: 0; }
+
+  /* interview questions */
+  .qas { display: grid; gap: 8px; }
+  .qa { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  .qa summary { display: flex; gap: 10px; padding: 11px 14px; cursor: pointer; font-weight: 650; list-style: none; }
+  .qa summary::-webkit-details-marker { display: none; }
+  .qa summary::before { content: "+"; flex: none; width: 10px; font: 700 14px/1.5 var(--mono); color: var(--c); }
+  .qa[open] summary::before { content: "–"; }
+  .qa summary:hover { background: color-mix(in srgb, var(--c) 6%, transparent); }
+  .sec .qa p { margin: 0; padding: 0 14px 13px 34px; }
+  @media (min-width: 901px) and (max-width: 1480px) { #bigo, #iq { display: none; } }   /* the sidebar has both links */
+  .jump { display: inline-flex; margin: 0 0 16px; }
+  .sec code, .hit code { overflow-wrap: anywhere; }
+  .tile .adv { align-self: flex-start; font: 700 10px var(--mono); letter-spacing: .04em; text-transform: uppercase; padding: 1px 7px; border-radius: 999px; border: 1px solid currentColor; opacity: .85; }
+  .g-opts .q-ann, .g-opts .q-set, .g-opts .q-act, .g-opts .q-sec { font-family: var(--mono); font-size: 13px; font-weight: 500; white-space: pre-wrap; word-break: break-word; text-align: left; }
+  #side .lbl { margin: 12px 10px 4px; font: 700 10.5px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--soft); }
+
+  /* big-o + search */
+  .filter { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 4px; }
+  .filter button { padding: 6px 12px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--paper); cursor: pointer;
+         font: 700 12px var(--mono); }
+  .filter button.on { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+  .sec h3 a { color: inherit; text-decoration: none; }
+  .sec h3 a:hover { text-decoration: underline; text-underline-offset: .2em; }
+  .bo td:last-child { text-align: right; white-space: nowrap; }
+  .bo .cx + .cx { margin-left: 6px; }
+  .bo small { font: 500 10.5px var(--mono); color: var(--soft); margin: 0 4px 0 8px; text-transform: uppercase; }
+  .hit { display: block; width: 100%; text-align: left; margin-top: 8px; padding: 12px 16px; border-radius: 14px; cursor: pointer;
+         background: var(--paper); border: 1.5px solid var(--line); transition: border-color .15s, transform .12s; }
+  .hit:hover { border-color: var(--c); transform: translateX(3px); }
+  .hit small { display: block; margin-bottom: 3px; font: 700 11px var(--mono); letter-spacing: .05em; text-transform: uppercase; color: var(--c); }
+  mark { background: var(--marker); color: #14203a; border-radius: 3px; padding: 0 1px; }
+
+  /* ---------- quiz + flashcards ---------- */
+  dialog { border: 0; padding: 0; border-radius: 22px; background: var(--paper); color: var(--ink);
+           width: min(540px, calc(100vw - 28px)); box-shadow: 0 30px 80px rgba(0,0,0,.35); }
+  dialog::backdrop { background: rgba(10,16,30,.55); backdrop-filter: blur(4px); }
+  dialog[open] { animation: rise .3s cubic-bezier(.2,.8,.3,1); }
+  @keyframes rise { from { opacity: 0; transform: translateY(18px) scale(.97); } }
+  .g-head { display: flex; align-items: center; gap: 10px; padding: 16px 20px 0; }
+  .g-head select { flex: 1; min-width: 0; padding: 7px 10px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--wash); }
+  .g-stat { font: 700 13px var(--mono); padding: 5px 10px; border-radius: 999px; background: var(--wash); white-space: nowrap; }
+  .g-close { width: 34px; height: 34px; border: 0; border-radius: 50%; background: var(--wash); cursor: pointer; font-size: 16px; }
+  .g-track { height: 5px; margin: 14px 20px 0; border-radius: 5px; background: var(--line); overflow: hidden; }
+  .g-track i { display: block; height: 100%; width: var(--w, 0%); background: var(--blue); transition: width .35s; }
+  .g-body { padding: 22px 20px 20px; }
+  .g-kicker { margin: 0; font: 500 11.5px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--soft); }
+  .g-cue { margin: 8px 0 18px; font-size: 21px; font-weight: 750; line-height: 1.25; text-wrap: balance; min-height: 2.5em; }
+  .g-cue.long { font-size: 17px; font-weight: 650; text-wrap: pretty; }
+  .g-opts { display: grid; gap: 9px; }
+  .g-opts button { display: flex; align-items: center; gap: 12px; text-align: left; padding: 12px 14px; cursor: pointer;
+           border: 1.5px solid var(--line); border-radius: 14px; background: var(--paper); font-weight: 500; font-size: 15px;
+           transition: transform .12s, border-color .15s, background .15s; animation: pop .3s both; animation-delay: calc(var(--i) * 45ms); }
+  .g-opts button kbd { font: 700 11px var(--mono); color: var(--soft); border: 1px solid var(--line); border-radius: 6px; padding: 2px 7px; }
+  .g-opts button:not(:disabled):hover { border-color: var(--blue); transform: translateX(4px); }
+  .g-opts button:disabled { cursor: default; }
+  .g-opts .right { border-color: var(--easy); background: color-mix(in srgb, var(--easy) 14%, var(--paper)); font-weight: 650; }
+  .g-opts .wrong { border-color: var(--hard); background: color-mix(in srgb, var(--hard) 12%, var(--paper)); animation: shake .35s; }
+  @keyframes shake { 25% { transform: translateX(-6px); } 50% { transform: translateX(6px); } 75% { transform: translateX(-3px); } }
+  .g-foot { display: flex; align-items: center; gap: 12px; min-height: 42px; margin-top: 16px; }
+  .g-foot p { margin: 0; flex: 1; color: var(--soft); }
+  .g-foot p b { color: var(--ink); }
+  .g-end { text-align: center; padding: 10px 0 4px; }
+  .g-end .big { font: 750 54px/1 var(--sans); margin: 6px 0; }
+  .g-end p { color: var(--soft); margin: 6px 0 18px; }
+  .fc { display: block; width: 100%; height: 260px; padding: 0; border: 0; background: none; cursor: pointer;
+        touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+  .fc-in { width: 100%; height: 100%; }
+  .fc.turn .fc-in { animation: turn .34s cubic-bezier(.2,.8,.3,1); }
+  @keyframes turn { from { transform: scaleX(0); } }
+  .fc-face { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 12px; padding: 20px; text-align: center; border-radius: 18px; border: 1.5px solid var(--line); background: var(--wash); }
+  .fc-face.rear { border-color: var(--blue); background: color-mix(in srgb, var(--blue) 12%, var(--paper)); }
+  .fc:not(.flip) .fc-face.rear, .fc.flip .fc-face:not(.rear) { display: none; }
+  .fc-face b { font-size: 21px; font-weight: 750; line-height: 1.25; text-wrap: balance; }
+  .fc-face.rear b { font-size: 24px; color: var(--blue); }
+  .fc-face b.long { font-size: 16px; font-weight: 650; line-height: 1.4; text-wrap: pretty; }
+  .fc-face small { font: 500 11.5px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--soft); }
+  .fc-acts { display: flex; gap: 10px; margin-top: 14px; }
+  .fc-acts .btn { flex: 1; min-height: 44px; }
+  .fc-acts .again { color: var(--hard); } .fc-acts .got { color: var(--easy); }
+  .fc-tip { margin: 12px 0 0; text-align: center; color: var(--soft); font-size: 12.5px; }
+  .tabs { display: none; }
+  .bit { position: fixed; width: 8px; height: 8px; border-radius: 2px; pointer-events: none; z-index: 99; }
+
+  /* ---------- phones ---------- */
+  @media (max-width: 900px) { #side { display: none; } }
+  @media (max-width: 720px) {
+    .top { padding: 10px 12px; gap: 8px 10px; }
+    .brand h1 { font-size: 15px; }
+    .brand p, .search kbd, .best { display: none; }
+    .search { flex: 1 1 80px; max-width: none; }
+    .search input { font-size: 16px; padding: 8px 12px; }
+    #play, #flash, #recall, #bigo, #iq { display: none; }
+    .btn { min-height: 40px; }
+    .meters { margin-left: 0; width: 100%; gap: 12px; }
+    .meter { flex: 1; min-width: 0; }
+    #stage { padding: 14px 12px 28px; }
+    h2.view { font-size: 20px; }
+    .grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .tile { min-height: 96px; padding: 12px 12px 14px; }
+    .tile .gist { display: none; }
+    .tile .t { font-size: 15px; flex: 1; }
+    .back { display: inline-flex; align-items: center; min-height: 40px; margin: 0 0 10px; padding: 0 14px 0 10px;
+        border: 1.5px solid var(--line); border-radius: 999px; background: var(--paper); font-weight: 500; text-decoration: none; color: inherit; }
+    .hero { padding: 16px; border-radius: 16px; }
+    .hero h2 { font-size: 24px; }
+    .hero .btn { min-height: 40px; }
+    .chips { top: -14px; }
+    .sec { padding: 14px 14px 16px; border-radius: 14px; }
+    .code pre { font-size: 12px; padding: 12px; }
+    dl.terms { grid-template-columns: 1fr; }
+    dl.terms dd { border-top: 0; padding-top: 0; }
+    dl.terms dt { background: none; padding-bottom: 2px; }
+    dl.terms dt:first-of-type + dd { border-top: 0; }
+    /* wide tables turn into stacked rows */
+    table.stack thead { display: none; }
+    table.stack tr { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; padding: 10px 12px; border-top: 1px solid var(--line); }
+    table.stack tr:first-child { border-top: 0; }
+    table.stack td { padding: 0; border: 0; }
+    table.stack td:first-child { flex: 1 1 50%; order: 1; }
+    table.stack td.cxc { flex: none; order: 2; }
+    table.stack td.cxc[data-l]::before { content: attr(data-l) " "; font: 500 10.5px var(--mono); color: var(--soft); text-transform: uppercase; }
+    table.stack td.wide { flex: 1 1 100%; order: 3; color: var(--soft); }
+    table.stack td.wide[data-l]::before { content: attr(data-l) ": "; font-size: 12px; font-weight: 650; }
+    .bo td:last-child { white-space: normal; }
+    .nav2 a { padding: 10px 12px; font-size: 13.5px; }
+    .tabs { display: flex; flex: none; background: var(--paper); border-top: 1px solid var(--line);
+        padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); z-index: 5; }
+    .tabs button { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; min-height: 50px; padding: 6px 2px;
+        border: 0; border-radius: 12px; background: none; color: var(--soft); font-size: 11px; font-weight: 500; cursor: pointer; }
+    .tabs svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .tabs button.on { color: var(--blue); background: color-mix(in srgb, var(--blue) 10%, transparent); font-weight: 650; }
+    .tabs button:active { transform: scale(.95); }
+    .g-head { padding: 14px 14px 0; gap: 8px; }
+    .g-track { margin: 12px 14px 0; }
+    .g-body { padding: 18px 14px 16px; }
+    .g-cue { font-size: 19px; text-wrap: pretty; }
+  }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+  .fc-face b { overflow-wrap: anywhere; }
+  .map dt a { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  .map dt a.ext { color: var(--blue); }
+  /* step flows, sample answers, level tag */
+  .flow { margin: 0 0 14px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--wash); }
+  .flow ol { display: flex; flex-wrap: wrap; gap: 8px 4px; margin: 0; padding: 0; list-style: none; }
+  .sec .flow li { display: flex; align-items: center; gap: 4px; margin: 0; font-size: 13px; font-weight: 650; }
+  .flow li span { padding: 5px 10px; border: 1px solid color-mix(in srgb, var(--c) 45%, var(--line)); border-radius: 8px; background: var(--paper); }
+  .flow li + li::before { content: "→"; color: var(--c); font-weight: 750; }
+  .flow figcaption { margin-top: 8px; font-size: 12.5px; color: var(--soft); }
+  .say { margin: 0 0 14px; padding: 12px 16px 14px; border-radius: 4px 16px 16px 16px; border: 1.5px solid color-mix(in srgb, var(--easy) 45%, var(--line)); background: color-mix(in srgb, var(--easy) 7%, var(--paper)); }
+  .say figcaption { margin-bottom: 4px; font: 700 11px var(--mono); letter-spacing: .05em; text-transform: uppercase; color: var(--easy); }
+  .say blockquote { margin: 0; line-height: 1.6; }
+  .say.bad { border-color: color-mix(in srgb, var(--hard) 40%, var(--line)); background: color-mix(in srgb, var(--hard) 6%, var(--paper)); }
+  .say.bad figcaption { color: var(--hard); }
+  .qa summary span { flex: 1; }
+  .lv { align-self: flex-start; flex: none; margin-top: 1px; padding: 1px 7px; border: 1px solid color-mix(in srgb, var(--c) 50%, var(--line)); border-radius: 999px; font: 700 10.5px/1.6 var(--mono); color: var(--c); }
+  @media (max-width: 350px) { .brand { flex: 1 0 100%; } }
+</style>
+<script>
+  // Analytics with consent. Visitors in Europe are asked first; elsewhere it is on by default and can be switched off
+  // from the "Analytics choices" link. Never runs on localhost or a file opened from disk.
+  (() => {
+    const GA_ID = "GTM-TQP64W46";   // Google tag ID from the Analytics install snippet (a "G-…" measurement ID also works)
+    const CLARITY_ID = "zxp51d0idk";  // Microsoft Clarity project ID
+    const KEY = "dsa-analytics";      // "yes" or "no"; one answer covers every page on this site
+    const live = location.protocol === "https:" && !/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+    let tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch {}
+    // EU, EEA, UK and Switzerland by clock setting, including the EU's overseas regions. An unknown timezone is asked too.
+    const mustAsk = !tz || /^(Europe\/|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)|Asia\/(Nicosia|Famagusta)|Arctic\/|Indian\/(Reunion|Mayotte)|America\/(Cayenne|Guadeloupe|Martinique|Marigot|St_Barthelemy))/.test(tz);
+    const saved = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
+    const allowed = () => saved() === "yes" || (saved() !== "no" && !mustAsk);
+    const load = src => { const s = document.createElement("script"); s.async = true; s.src = src; document.head.append(s); };
+    let running = false;
+    function start() {
+      if (running || !live) return; running = true;
+      if (GA_ID) { window.dataLayer = window.dataLayer || []; window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag("consent", "default", { analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
+        window.gtag("js", new Date());
+        if (GA_ID.startsWith("GTM-")) load("https://www.googletagmanager.com/gtm.js?id=" + GA_ID);          // as in Google's own snippet for this tag
+        else { window.gtag("config", GA_ID); load("https://www.googletagmanager.com/gtag/js?id=" + GA_ID); } }
+      if (CLARITY_ID) { window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+        load("https://www.clarity.ms/tag/" + CLARITY_ID); window.clarity("consent"); }
+    }
+    function stop() {                                  // scripts already on the page cannot be unloaded, so tell them to stop; nothing loads from the next visit
+      if (!running) return;
+      if (window.gtag) window.gtag("consent", "update", { analytics_storage: "denied" });
+      if (window.clarity) window.clarity("consent", false);
+    }
+    if (allowed()) start();
+
+    // ---- banner ----
+    let bar = null;
+    function choose(yes) { try { localStorage.setItem(KEY, yes ? "yes" : "no"); } catch {} yes ? start() : stop(); if (bar) bar.hidden = true; }
+    function ask() {
+      if (!bar) {
+        const css = document.createElement("style");
+        css.textContent = `.an-bar { position: fixed; left: 50%; translate: -50% 0; z-index: 30; display: flex; align-items: center; gap: 12px 16px; width: min(720px, calc(100vw - 24px));
+            padding: 14px 16px; border-radius: 16px; background: var(--paper, #fff); color: var(--ink, #14203a); border: 1.5px solid var(--line, #d3dcea);
+            box-shadow: 0 12px 40px rgba(0,0,0,.22); font: 400 13.5px/1.5 var(--sans, system-ui, sans-serif); }
+          .an-bar[hidden] { display: none; } .an-bar div { flex: 1; min-width: 0; } .an-bar b { display: block; font-size: 14.5px; font-weight: 750; }
+          .an-bar span { color: var(--soft, #52607a); } .an-bar i { font-style: normal; font-size: 12px; white-space: nowrap; } .an-bar p { display: flex; gap: 8px; margin: 0; flex: none; }
+          .an-bar button { padding: 8px 16px; border-radius: 999px; border: 1.5px solid var(--line, #d3dcea); background: var(--paper, #fff); color: inherit; font: inherit; font-weight: 650; cursor: pointer; }
+          .an-bar button:hover { border-color: var(--blue, #1c4fd1); }
+          @media (max-width: 600px) { .an-bar { flex-direction: column; align-items: stretch; } .an-bar button { flex: 1; min-height: 42px; } }`;
+        document.head.append(css);
+        bar = document.createElement("section"); bar.className = "an-bar"; bar.setAttribute("aria-label", "Analytics choice");
+        bar.innerHTML = `<div><b>Quick question</b><span>Can we track which topics you open? It helps us build better content. Uses Google Analytics and Microsoft Clarity (clicks and scrolling).</span></div>
+          <p><button type="button" data-an="no">Nope</button><button type="button" data-an="yes">Okay</button></p>`;
+        bar.onclick = e => { const b = e.target.closest("[data-an]"); if (b) choose(b.dataset.an === "yes"); };
+        document.body.append(bar);
+      }
+      const tabs = document.querySelector("nav.tabs");                // sit above the phone tab bar where a page has one
+      bar.style.bottom = 12 + (tabs ? tabs.offsetHeight : 0) + "px"; bar.hidden = false;
+    }
+    window.analyticsChoices = ask;
+    document.addEventListener("click", e => { if (e.target.closest && e.target.closest("[data-analytics-choices]")) ask(); });
+    const first = () => { if (live && mustAsk && !saved()) ask(); };
+    document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", first) : first();
+  })();
+</script>
+</head>
+<body>
+<!-- seo:noscript:start (read by crawlers and assistants that do not run scripts; hidden in a normal browser) -->
+<noscript>
+  <h1>Testing Quick Revision</h1>
+  <p>Interactive software testing revision for SDE-1 to SDE-2: 20 topics from JUnit and Mockito to integration, contract, flaky and load tests, 120 interview questions, flashcards and quizzes.</p>
+  <h2>Topics</h2>
+  <ul><li><a href="https://priynshuchouhn.github.io/testing-quick-revision/#why">Why Test &amp; the Test Pyramid</a>: Kinds of tests, how many of each, and what they cost.</li><li><a href="https://priynshuchouhn.github.io/testing-quick-revision/#good">What Makes a Good Test</a>: FIRST, arrange-act-assert, names, and testing behaviour.</li><li><a href="https://priynshuchouhn.github.io/testing-quick-revision/#cases">Choosing Test Cases</a>: Boundaries, groups, decision tables. How to find the cases that matter.</li><li><a href="https://priynshuchouhn.github.io/testing-quick-revision/#doubles">Test Doubles: Stub, Fake, Mock, Spy</a>: Five kinds of stand-in, and when each one is right.</li><li><a href="https://priynshuchouhn.github.io/testing-quick-revision/#junitdeep">JUnit: Beyond the Basics</a>: Grouped asserts, method sources, nested tests and your own extension.</li><li><a href="https://priynshuchouhn.github.io/testing-quick-revision/#mockitodeep">Mockito: Matchers, Answers &amp; Mistakes</a>: The errors you will meet, and what they mean.</li><li><a href="https://priynshuchouhn.github.io/testing-quick-revision/#testable">Code That Is Easy to Test</a>: Pass things in, separate thinking from doing, control time.</li><li><a href="https://priynshuchouhn.github.io/testing-quick-revision/#tdd">TDD &amp; BDD</a>: Red, green, refactor, with a small worked example.</li><li><a href="https://priynshuchouhn.github.io/testing-quick-revision/#integration">Integration Tests &amp; Testcontainers</a>: Real database, real broker, and a stand-in for other companies’ APIs.</li><li><a href="https://priynshuchouhn.github.io/testing-quick-revision/#apitests">API Testing</a>: What to check for each endpoint, beyond “it returns 200”.</li><li><a href="https://priynshuchouhn.github.io/testing-quick-revision/#contracts">Contract Tests Between Services</a>: Find a broken API before it is released, without starting everything.</li><li><a href="https://priynshuchouhn.github.io/testing-quick-revision/#asynctests">Testing Async, Threads &amp; Kafka</a>: No sleeping. Wait for a condition, and force the race to happen.</li><li><a href="https://priynshuchouhn.github.io/testing-quick-revision/#e2e">End-to-End &amp; UI Tests</a>: A few important paths, stable selectors, and Selenium or Playwright.</li><li><a href="https://priynshuchouhn.github.io/testing-quick-revision/#flaky">Flaky Tests</a>: Green, red, green without a change. Causes and cures.</li><li><a href="https://priynshuchouhn.github.io/testing-quick-revision/#coverage">Coverage &amp; Mutation Testing</a>: What the percentage says, and what it hides.</li><li><a href="https://priynshuchouhn.github.io/testing-quick-revision/#load">Performance &amp; Load Testing</a>: Load, stress, spike, soak, and reading p99 correctly.</li><li><a href="https://priynshuchouhn.github.io/testing-quick-revision/#types">Smoke, Sanity, Regression &amp; More</a>: The names of tests, and the life of a bug.</li><li><a href="https://priynshuchouhn.github.io/testing-quick-revision/#pipeline">Tests in the CI Pipeline</a>: What runs when, quality gates, and releasing with little risk.</li><li><a href="https://priynshuchouhn.github.io/testing-quick-revision/#legacy">Old Code Without Tests</a>: How to change it without fear.</li><li><a href="https://priynshuchouhn.github.io/testing-quick-revision/#scenarios">“How Would You Test This?”</a>: Classic questions with an order you can always use.</li></ul>
+  <h2>Related pages</h2>
+  <ul><li><a href="https://priynshuchouhn.github.io/os-quick-revision/">Operating Systems Quick Revision</a>: Interactive operating systems revision for SDE-1 to SDE-2.</li><li><a href="https://priynshuchouhn.github.io/networks-quick-revision/">Computer Networks Quick Revision</a>: Interactive computer networks revision for SDE-1 to SDE-2.</li><li><a href="https://priynshuchouhn.github.io/dbms-quick-revision/">DBMS Quick Revision</a>: Interactive DBMS revision for SDE-1 to SDE-2.</li><li><a href="https://priynshuchouhn.github.io/hr-quick-revision/">HR &amp; Behavioural Quick Revision</a>: Interactive HR and behavioural interview prep for SDE-1 to SDE-2.</li><li><a href="https://priynshuchouhn.github.io/microservices-quick-revision/">Microservices, Kafka &amp; Redis Quick Revision</a>: Interactive microservices, Kafka and Redis revision for SDE-1 to SDE-2.</li><li><a href="https://priynshuchouhn.github.io/java-quick-revision/">Java Quick Revision</a>: Java revision guide: collections, threads, JVM.</li><li><a href="https://priynshuchouhn.github.io/spring-boot-quick-revision/">Spring Boot Quick Revision</a>: Spring Boot revision guide with annotations.</li><li><a href="https://priynshuchouhn.github.io/hld-quick-revision/">HLD Quick Revision</a>: System design revision guide with design problems.</li><li><a href="https://priynshuchouhn.github.io/lld-quick-revision/">LLD Quick Revision</a>: Low-level design guide with worked Java designs.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/">SQL Quick Revision</a>: SQL revision guide with runnable queries.</li><li><a href="https://priynshuchouhn.github.io/dsa-quick-revision/">DSA Quick Revision</a>: Data structures and algorithms revision guide.</li></ul>
+  <p>This page needs JavaScript for its interactive features.</p>
+</noscript>
+<!-- seo:noscript:end -->
+<header class="top">
+  <div class="brand" id="brand">
+    <h1>Testing Quick <mark>Revision</mark></h1>
+    <p>20 topics: JUnit, Mockito, integration, load, CI.</p>
+  </div>
+  <label class="search">
+    <input id="q" type="search" placeholder="Search anything…" aria-label="Search every topic">
+    <kbd>/</kbd>
+  </label>
+  <div class="actions">
+    <button class="btn primary" id="play">▶ Quiz me</button>
+    <button class="btn" id="flash" title="One fact per card: tap to flip, swipe to sort">Flashcards</button>
+    <button class="btn" id="recall" title="Blur definitions and code; tap one to reveal it">Hide answers</button>
+    <button class="btn" id="bigo" title="Every topic and the guide that covers it">Topic map</button>
+    <button class="btn" id="iq" title="Every interview question in the guide on one page">Interview Q&amp;A</button>
+    <button class="btn icon" id="theme" title="Switch light / dark" aria-label="Switch light or dark theme">◐</button>
+  </div>
+  <div class="meters">
+    <span class="best" id="best" title="Best quiz streak"></span>
+    <div class="meter" id="m-rev">Revised <b></b><i></i></div>
+  </div>
+</header>
+
+<div class="shell">
+  <nav id="side" aria-label="Topics"></nav>
+  <main id="stage"></main>
+</div>
+
+<nav class="tabs" aria-label="Sections">
+  <button id="t-home" class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>Topics</button>
+  <button id="t-bigo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 6.500l5.500-2.500 6 2.500 5.500-2.500v13.500l-5.500 2.500-6-2.500-5.500 2.500z"/><path d="M9 4v13.500M15 6.500V20"/></svg>Map</button>
+  <button id="t-cards"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="4" width="12" height="16" rx="2"/><path d="M4 7v10"/></svg>Cards</button>
+  <button id="t-quiz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M10 8.5v7l5.5-3.5z"/></svg>Quiz</button>
+  <button id="t-hide" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6.5 9.500-6.500S21.500 12 21.500 12s-3.500 6.500-9.500 6.500S2.500 12 2.500 12z"/><circle cx="12" cy="12" r="2.8"/></svg><span>Hide</span></button>
+</nav>
+
+<dialog id="game" aria-label="Quiz">
+  <div class="g-head">
+    <select id="g-topic" aria-label="Quiz topic"></select>
+    <span class="g-stat" id="g-score" title="Score this round">0</span>
+    <span class="g-stat" id="g-streak" title="Current streak">🔥 0</span>
+    <button class="g-close" id="g-close" aria-label="Close quiz">✕</button>
+  </div>
+  <div class="g-track"><i id="g-bar"></i></div>
+  <div class="g-body" id="g-body"></div>
+</dialog>
+
+<dialog id="cards" aria-label="Flashcards">
+  <div class="g-head">
+    <select id="c-topic" aria-label="Flashcard topic"></select>
+    <span class="g-stat" id="c-count" title="Cards you knew">0/0</span>
+    <button class="g-close" id="c-close" aria-label="Close flashcards">✕</button>
+  </div>
+  <div class="g-track"><i id="c-bar"></i></div>
+  <div class="g-body" id="c-body"></div>
+</dialog>
+
+<script>
+/* Content. One object per topic: id, t: title, g: starts a sidebar group, gist, s: sections of { h: heading, b: blocks }.
+   Blocks: {p} paragraph, {note}, {ul}, {ol}, {code, cap, l: language}, {terms: [[term, definition]]},
+           {tb: {hd, rows, term}} table, {qa: [[question, answer, 2 if it is an SDE-2 question]]},
+           {flow: [step, step], cap}, {say: "sample answer", cap, bad: true for a weak one}.
+   Markup inside text: **bold** and `code`. "// →" in the code shows what that line prints. */
+const T = [
+{ id: "why", g: "Foundations", t: "Why Test & the Test Pyramid", gist: "Kinds of tests, how many of each, and what they cost.", s: [
+  { h: "What tests give you", b: [
+    { ul: ["**Courage to change code.** This is the biggest win.", "Bugs are found in minutes and not by customers.", "They show how the code is meant to be used.", "Code that is hard to test is often badly designed. Tests tell you early."] },
+    { p: "Tests can show that bugs **exist**. They can never prove that there are none." } ] },
+  { h: "The pyramid", b: [
+    { tb: { hd: ["Level", "Checks", "Speed", "How many"], rows: [
+      ["Unit", "One small behaviour, no network or database", "Milliseconds", "Most"],
+      ["Integration", "Your code with a real database, broker or HTTP", "Seconds", "Some"],
+      ["Contract", "Two services still understand each other", "Seconds", "One set per pair"],
+      ["End-to-end", "The whole system, like a user", "Minutes", "Few, for the main paths"] ] } },
+    { terms: [
+      ["Ice cream cone", "The pyramid upside down: mostly slow UI or manual checks. A common problem."],
+      ["Testing trophy", "A shape with more weight on the middle, popular for frontends and thin services."] ] },
+    { note: "The shape is a guide, not a law. A service that only moves data between HTTP and a database needs more integration tests than unit tests." } ] },
+  { h: "Words that are mixed up", b: [
+    { tb: { hd: ["Word", "Meaning"], term: true, k: "Which word fits?", rows: [
+      ["Verification", "Are we building it right? Reviews and checks against the specification"],
+      ["Validation", "Are we building the right thing? Checks with real users"],
+      ["Error", "A human mistake while thinking or typing"],
+      ["Defect (bug)", "The wrong place in the code"],
+      ["Failure", "What the user sees when it goes wrong"],
+      ["Black box", "You know only inputs and outputs, not the code"],
+      ["White box", "You look at the code and cover its branches"] ] } } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["What is the test pyramid?", "Many quick unit tests, fewer integration tests, and only a few end-to-end tests, because each level up is slower and less stable."],
+    ["Unit vs integration test?", "A unit test checks one behaviour without outside systems. An integration test checks that your code works together with a real one, such as a database."],
+    ["Verification vs validation?", "Verification: did we build it right? Validation: did we build the right thing?"],
+    ["Black box vs white box testing?", "Black box looks only at inputs and outputs. White box uses knowledge of the code, for example to cover each branch."],
+    ["Who should write tests?", "Developers write unit and integration tests with the code. Testers add exploration, risk and the view of the user."],
+    ["Where would you put most tests in a thin CRUD service?", "In integration tests with a real database, because there is hardly any logic to test alone.", 2],
+    ["The pyramid is upside down in your team. How do you change it?", "Stop adding end-to-end tests for details. For each bug found there, add a lower-level test, and delete slow tests that check the same thing.", 2] ] } ] } ] },
+
+{ id: "good", t: "What Makes a Good Test", gist: "FIRST, arrange-act-assert, names, and testing behaviour.", s: [
+  { h: "FIRST", b: [
+    { tb: { hd: ["Letter", "Means"], rows: [
+      ["**F**ast", "You run them all the time"],
+      ["**I**ndependent", "Any order, each one alone"],
+      ["**R**epeatable", "Same result today, tomorrow and in the pipeline"],
+      ["**S**elf-checking", "Green or red, nobody reads the output"],
+      ["**T**imely", "Written with the code, not months later"] ] } } ] },
+  { h: "Arrange, act, assert", b: [
+    { cap: "CartTest.java", code:
+`class Cart {
+    private final Map<String, Integer> prices = new HashMap<>();
+    void add(String item, int paise) {
+        if (paise < 0) throw new IllegalArgumentException("price of " + item + " is negative");
+        prices.merge(item, paise, Integer::sum);
+    }
+    int total() {
+        int sum = prices.values().stream().mapToInt(Integer::intValue).sum();
+        return sum >= 100_000 ? sum * 9 / 10 : sum;          // 10% off from 1,000 rupees
+    }
+}
+
+class CartTest {
+    @Test void givesTenPercentOffFromOneThousandRupees() {
+        var cart = new Cart();                               // arrange
+        cart.add("shoes", 100_000);
+
+        int total = cart.total();                            // act
+
+        assertEquals(90_000, total);                         // assert
+    }
+
+    @Test void givesNothingOffJustBelowTheLimit() {
+        var cart = new Cart();
+        cart.add("shoes", 99_999);
+        assertEquals(99_999, cart.total());
+    }
+
+    @Test void refusesNegativePricesAndNamesTheItem() {
+        var e = assertThrows(IllegalArgumentException.class, () -> new Cart().add("pen", -1));
+        assertTrue(e.getMessage().contains("pen"));
+    }
+}` },
+    { p: "Look at the names. When one fails, you know what is broken **without opening the file**." } ] },
+  { h: "Test behaviour, not the inside", b: [
+    { tb: { hd: ["Breaks with every clean-up", "Survives it"], rows: [
+      ["Checks that `calculate()` was called twice", "Checks the total"],
+      ["Tests a private method by reflection", "Tests it through the public one"],
+      ["Compares a whole JSON text", "Checks the fields that matter"],
+      ["One test with 25 checks", "Several tests with one reason to fail each"] ] } },
+    { note: "Ask of every test: **if I improve the code without changing what it does, does this test stay green?** If not, it checks the inside." } ] },
+  { h: "Test data", b: [
+    { p: "Use a small **builder** with sensible defaults, and set only what matters for this test:" },
+    { cap: "Only the interesting part is visible", code:
+`record User(String name, int age, boolean active) {
+    static User any() { return new User("asha", 30, true); }
+    User withAge(int a) { return new User(name, a, active); }
+}
+
+class Rules {
+    static boolean mayBuy(User u) { return u.active() && u.age() >= 18; }
+
+    public static void main(String[] args) {
+        System.out.println(mayBuy(User.any().withAge(17)));   // → false
+        System.out.println(mayBuy(User.any().withAge(18)));   // → true
+    }
+}` } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["What makes a good unit test?", "Quick, independent, repeatable, with one reason to fail and a name that tells the rule."],
+    ["What is AAA?", "Arrange the data, act once, assert the result. The same as given, when, then."],
+    ["Should you test private methods?", "No, test them through the public ones. If that is hard, the private part probably wants to be its own class."],
+    ["One assert per test?", "One **behaviour** per test. Several checks on the same result are fine."],
+    ["Why not use loops and conditions in tests?", "Then the test itself can have bugs. Keep it flat, or use a parameterized test."],
+    ["When is a test worse than no test?", "When it breaks at every change, fails by chance or can never fail. People stop trusting all tests.", 2],
+    ["Should test code be as clean as real code?", "Clean, yes, but a bit of repetition is fine. A reader should understand one test without jumping around.", 2] ] } ] } ] },
+
+{ id: "cases", t: "Choosing Test Cases", gist: "Boundaries, groups, decision tables. How to find the cases that matter.", s: [
+  { h: "Groups and boundaries", b: [
+    { p: "Rule: age 18 to 60 is allowed. You cannot test every number, so split them into groups and test **around the borders**, because that is where bugs live." },
+    { tb: { hd: ["Technique", "Test"], rows: [
+      ["Equivalence groups", "One from each: 10, 35, 70"],
+      ["Boundary values", "17, 18, 19 and 59, 60, 61"],
+      ["Special values", "0, -1, null, empty, very large"] ] } },
+    { cap: "AgeTest.java", code:
+`class Age {
+    static boolean allowed(int age) { return age >= 18 && age <= 60; }
+}
+
+class AgeTest {
+    @ParameterizedTest(name = "age {0} allowed: {1}")
+    @CsvSource({"17, false", "18, true", "60, true", "61, false", "0, false", "-1, false"})
+    void allowsFrom18To60(int age, boolean expected) {
+        assertEquals(expected, Age.allowed(age));
+    }
+}` } ] },
+  { h: "Decision table", b: [
+    { p: "Several conditions together? Write a table. It shows forgotten cases." },
+    { tb: { hd: ["Member", "Order over 1,000", "Coupon", "Discount"], rows: [
+      ["Yes", "Yes", "Yes", "20%"], ["Yes", "Yes", "No", "15%"], ["Yes", "No", "Any", "5%"], ["No", "Yes", "Any", "5%"], ["No", "No", "Any", "0%"] ] } },
+    { p: "Too many combinations? **Pairwise testing** covers every pair of values once. Most bugs come from one or two conditions, rarely from five." } ] },
+  { h: "A list for any function", b: [
+    { ul: ["Normal case", "Empty, null, one item, many items", "Smallest, largest, just outside", "Doubles, wrong order", "Special text: spaces, emoji, `O'Brien`, very long", "Time: midnight, end of month, 29 February, time zones", "Fails in the middle: what is left behind?", "Called twice, or by two people at once"] } ] },
+  { h: "Property-based tests", b: [
+    { p: "Do not check single examples, but a **rule that is always true**, with random input. For example: reversing twice gives the original. Tools: jqwik in Java." },
+    { cap: "The idea without a library", code:
+`static String shrink(String s) {                       // aaab → a3b1
+    var out = new StringBuilder();
+    for (int i = 0, j; i < s.length(); i = j) {
+        for (j = i; j < s.length() && s.charAt(j) == s.charAt(i); ) j++;
+        out.append(s.charAt(i)).append(j - i);
+    }
+    return out.toString();
+}
+static String grow(String s) {
+    var out = new StringBuilder();
+    var m = java.util.regex.Pattern.compile("(\\\\D)(\\\\d+)").matcher(s);
+    while (m.find()) out.append(m.group(1).repeat(Integer.parseInt(m.group(2))));
+    return out.toString();
+}
+public static void main(String[] args) {
+    var random = new Random(42);                       // fixed seed: you can repeat a failure
+    for (int i = 0; i < 10_000; i++) {
+        String s = random.ints(random.nextInt(20), 'a', 'd').mapToObj(c -> "" + (char) c).collect(Collectors.joining());
+        if (!grow(shrink(s)).equals(s)) throw new AssertionError(s);
+    }
+    System.out.println("10,000 ok");                   // → 10,000 ok
+}` } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["What is boundary value analysis?", "Testing at the edges of a range: just below, on and just above. Mistakes such as `<` instead of `<=` show up there."],
+    ["What is equivalence partitioning?", "Split the inputs into groups that behave the same, and test one from each."],
+    ["How do you test a function that has no limits given?", "Ask for them first. Then normal, empty, null, huge, wrong type and repeated input."],
+    ["Test cases for a login?", "Right data, wrong password, unknown user (same message), empty fields, locked account, many tries, case of the email, SQL in the field, session after logout."],
+    ["What is property-based testing?", "The tool makes many random inputs and checks a rule that must always be true. When it fails, it looks for the smallest failing input.", 2],
+    ["Ten switches, each on or off: 1,024 combinations. What do you do?", "Pairwise testing: about ten cases cover all pairs. Add the combinations that are risky for the business.", 2] ] } ] } ] },
+
+{ id: "doubles", t: "Test Doubles: Stub, Fake, Mock, Spy", gist: "Five kinds of stand-in, and when each one is right.", s: [
+  { h: "The five", b: [
+    { terms: [
+      ["Dummy", "Only fills a parameter. Never used."],
+      ["Stub", "Gives fixed answers."],
+      ["Fake", "Really works, but in a simple way, such as a repository on a `HashMap`."],
+      ["Spy", "Remembers what was done with it, so you can look afterwards."],
+      ["Mock", "Is told beforehand which calls to expect, and the test fails if they do not come."] ] },
+    { p: "Mockito’s `mock()` can play most of these roles. In talks, many people say “mock” for all of them." } ] },
+  { h: "State or interaction", b: [
+    { tb: { hd: ["", "Check the state", "Check the interaction"], rows: [
+      ["Question", "What is the result?", "Was it called correctly?"],
+      ["Example", "`assertEquals(90, cart.total())`", "`verify(mail).send(\"asha\")`"],
+      ["Use when", "Almost always", "The call **is** the result: mail sent, event published"] ] } } ] },
+  { h: "A fake is often nicer than ten mocks", b: [
+    { cap: "SignupTest.java", code:
+`interface Users {
+    Optional<String> find(String email);
+    void save(String email, String name);
+}
+
+class FakeUsers implements Users {                       // reuse it in every test
+    private final Map<String, String> data = new HashMap<>();
+    public Optional<String> find(String email) { return Optional.ofNullable(data.get(email)); }
+    public void save(String email, String name) { data.put(email, name); }
+}
+
+class Signup {
+    private final Users users;
+    private final Consumer<String> mail;
+    Signup(Users users, Consumer<String> mail) { this.users = users; this.mail = mail; }
+
+    boolean register(String email, String name) {
+        String key = email.trim().toLowerCase();
+        if (users.find(key).isPresent()) return false;
+        users.save(key, name);
+        mail.accept(key);
+        return true;
+    }
+}
+
+class SignupTest {
+    final Users users = new FakeUsers();
+    final List<String> sent = new ArrayList<>();         // a spy, made of a list
+    final Signup signup = new Signup(users, sent::add);
+
+    @Test void savesTheUserAndSendsOneMail() {
+        assertTrue(signup.register("Asha@x.in ", "Asha"));
+        assertEquals(Optional.of("Asha"), users.find("asha@x.in"));
+        assertEquals(List.of("asha@x.in"), sent);
+    }
+
+    @Test void refusesTheSameAddressInOtherLetters() {
+        signup.register("asha@x.in", "Asha");
+        assertFalse(signup.register("ASHA@x.in", "Other"));
+        assertEquals(1, sent.size());
+    }
+}` },
+    { note: "The fake must behave like the real one. Run the **same tests** against both: the fake, and the real repository with a database in a container." } ] },
+  { h: "What to replace", b: [
+    { tb: { hd: ["Replace", "Use the real one"], rows: [
+      ["Payment, mail, SMS", "Your own small classes"],
+      ["Clock and random numbers", "Lists, records, value objects"],
+      ["Slow or paid services", "The database, in integration tests"] ] } } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["Stub vs mock?", "A stub gives answers so the test can run. A mock also checks that it was called as expected."],
+    ["Mock vs spy in Mockito?", "A mock is empty: every method returns a default. A spy wraps a real object and runs its real methods."],
+    ["What is a fake?", "A simple version that really works, such as an in-memory repository."],
+    ["Too many mocks in a test. What does it tell you?", "The class has too many dependencies, or the test copies the code. Split the class or use fakes."],
+    ["Should you mock types you do not own?", "Better not. Wrap the library in your own small interface and mock that. Test the wrapper against the real thing.", 2],
+    ["How do you keep a fake honest?", "One shared set of tests that runs against both the fake and the real implementation.", 2] ] } ] } ] },
+
+{ id: "junitdeep", g: "Unit tests in Java", t: "JUnit: Beyond the Basics", gist: "Grouped asserts, method sources, nested tests and your own extension.", s: [
+  { h: "Useful tools", b: [
+    { tb: { hd: ["Tool", "Use"], term: true, k: "Which JUnit feature?", rows: [
+      ["assertAll", "Shows every failed check at once, not only the first"],
+      ["assertThrows", "Returns the exception, so you can look at its message"],
+      ["assertTimeoutPreemptively", "Stops the code if it takes too long"],
+      ["@MethodSource", "Input from a method, for objects and many cases"],
+      ["@EnumSource", "One run for each constant"],
+      ["@TempDir", "A fresh folder that is deleted afterwards"],
+      ["@Tag", "A label, to run only some of them"],
+      ["@RepeatedTest", "The same one many times, for example to look for flaky ones"],
+      ["assumeTrue", "Skips when the environment does not fit"] ] } } ] },
+  { h: "All together", b: [
+    { cap: "PriceTest.java", code:
+`enum Plan { FREE, PRO, TEAM }
+
+record Invoice(Plan plan, int users, int rupees) {
+    static Invoice of(Plan plan, int users) {
+        if (users < 1) throw new IllegalArgumentException("users: " + users);
+        return new Invoice(plan, users, switch (plan) { case FREE -> 0; case PRO -> 500 * users; case TEAM -> 400 * users; });
+    }
+}
+
+@DisplayName("Invoice")
+class PriceTest {
+    static Stream<Arguments> prices() {
+        return Stream.of(arguments(Plan.FREE, 3, 0), arguments(Plan.PRO, 2, 1000), arguments(Plan.TEAM, 10, 4000));
+    }
+
+    @ParameterizedTest @MethodSource("prices")
+    void multipliesByUsers(Plan plan, int users, int rupees) {
+        var invoice = Invoice.of(plan, users);
+        assertAll(
+            () -> assertEquals(rupees, invoice.rupees()),
+            () -> assertEquals(users, invoice.users()));
+    }
+
+    @Nested @DisplayName("with a wrong number of users")
+    class WrongUsers {
+        @ParameterizedTest @EnumSource(Plan.class)
+        void isRefusedInEveryPlan(Plan plan) {
+            var e = assertThrows(IllegalArgumentException.class, () -> Invoice.of(plan, 0));
+            assertEquals("users: 0", e.getMessage());
+        }
+    }
+
+    @Test void canBeWrittenToAFile(@TempDir java.nio.file.Path dir) throws Exception {
+        var file = dir.resolve("invoice.txt");
+        java.nio.file.Files.writeString(file, Invoice.of(Plan.PRO, 1).toString());
+        assertTrue(java.nio.file.Files.readString(file).contains("rupees=500"));
+    }
+}` } ] },
+  { h: "Your own extension", b: [
+    { p: "An **extension** adds behaviour around tests: start a server, create a user, measure time. `MockitoExtension` and `SpringExtension` are extensions." },
+    { cap: "SlowTest.java", code:
+`class Stopwatch implements BeforeEachCallback, AfterEachCallback {
+    static final List<String> seen = new ArrayList<>();
+    private static final ExtensionContext.Namespace NS = ExtensionContext.Namespace.create(Stopwatch.class);
+
+    @Override public void beforeEach(ExtensionContext c) { c.getStore(NS).put("start", System.nanoTime()); }
+    @Override public void afterEach(ExtensionContext c) {
+        long ms = (System.nanoTime() - c.getStore(NS).get("start", long.class)) / 1_000_000;
+        if (ms > 50) seen.add(c.getDisplayName() + " is slow");
+    }
+}
+
+@ExtendWith(Stopwatch.class)
+@TestMethodOrder(MethodOrderer.MethodName.class)
+class SlowTest {
+    @Test void a_slow() throws Exception { Thread.sleep(80); }
+    @Test void b_reported() { assertEquals(List.of("a_slow() is slow"), Stopwatch.seen); }
+}` } ] },
+  { h: "Versions", b: [
+    { tb: { hd: ["", "JUnit 4", "JUnit 5 and 6"], rows: [
+      ["Java", "5 and later", "JUnit 5: 8 and later. JUnit 6: 17 and later"],
+      ["Extend with", "One `@RunWith`, plus rules", "Many `@ExtendWith`"],
+      ["Exceptions", "`@Test(expected = ...)`", "`assertThrows`"],
+      ["Package", "`org.junit`", "`org.junit.jupiter.api`"] ] } },
+    { p: "JUnit 6 looks almost the same as 5 in your code. Mixing `org.junit.Test` with the new engine by mistake means the test **does not run**, and nothing turns red." } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["What is a parameterized test?", "One test method that runs for many inputs, from `@ValueSource`, `@CsvSource`, `@MethodSource` or `@EnumSource`."],
+    ["Why `assertAll`?", "Without it the first failed assert hides the rest. With it you see all of them."],
+    ["How do you test an exception?", "`assertThrows` returns it, so you can also check the message or the cause."],
+    ["`@BeforeEach` vs `@BeforeAll`?", "Before every test, or once per class. `@BeforeAll` must be static unless the class has one instance for all tests."],
+    ["Does JUnit run tests in the order they are written?", "No. The order is fixed but not obvious. Tests must not depend on it."],
+    ["What is a JUnit extension?", "A class that hooks into the life of a test, for example before each or to supply a parameter. It replaced runners and rules.", 2],
+    ["How do you run tests in parallel?", "Switch on `junit.jupiter.execution.parallel.enabled` and choose the mode. First remove shared state such as static fields, fixed ports and shared rows.", 2] ] } ] } ] },
+
+{ id: "mockitodeep", t: "Mockito: Matchers, Answers & Mistakes", gist: "The errors you will meet, and what they mean.", s: [
+  { h: "Beyond when and verify", b: [
+    { cap: "ShopTest.java", code:
+`interface Stock { int left(String item); void take(String item, int n); }
+interface Pay { String charge(String user, int amount); }
+
+class Shop {
+    private final Stock stock; private final Pay pay;
+    Shop(Stock stock, Pay pay) { this.stock = stock; this.pay = pay; }
+
+    String buy(String user, String item, int n) {
+        if (stock.left(item) < n) return "SOLD OUT";
+        String id = retry(() -> pay.charge(user, 100 * n));
+        stock.take(item, n);
+        return id;
+    }
+    private String retry(Supplier<String> call) {
+        try { return call.get(); } catch (IllegalStateException e) { return call.get(); }
+    }
+}
+
+@ExtendWith(MockitoExtension.class)
+class ShopTest {
+    @Mock Stock stock;
+    @Mock Pay pay;
+    @InjectMocks Shop shop;
+
+    @Test void triesThePaymentTwice() {
+        when(stock.left("pen")).thenReturn(5);
+        when(pay.charge("asha", 200)).thenThrow(new IllegalStateException("busy")).thenReturn("p-1");
+
+        assertEquals("p-1", shop.buy("asha", "pen", 2));
+        verify(pay, times(2)).charge("asha", 200);
+    }
+
+    @Test void takesTheStockOnlyAfterThePayment() {
+        when(stock.left(anyString())).thenReturn(5);
+        when(pay.charge(eq("asha"), anyInt())).thenAnswer(call -> "p-" + call.getArgument(1));
+
+        assertEquals("p-300", shop.buy("asha", "pen", 3));
+        InOrder order = inOrder(pay, stock);
+        order.verify(pay).charge("asha", 300);
+        order.verify(stock).take("pen", 3);
+    }
+
+    @Test void chargesNothingWhenSoldOut() {              // left() returns 0 by default
+        assertEquals("SOLD OUT", shop.buy("asha", "pen", 1));
+        verifyNoInteractions(pay);
+        verify(stock, never()).take(any(), anyInt());
+    }
+}` } ] },
+  { h: "Error messages", b: [
+    { tb: { hd: ["Message", "Cause", "Fix"], rows: [
+      ["`InvalidUseOfMatchersException`", "Matcher and plain value mixed", "`eq(\"asha\")` for the plain one"],
+      ["`UnnecessaryStubbingException`", "You prepared a call that never happened", "Delete it. Do not switch to lenient"],
+      ["`PotentialStubbingProblem`", "Called with other arguments than prepared", "Often a real bug. Look closely"],
+      ["`WantedButNotInvoked`", "The call did not come", "Wrong object, or the code stopped earlier"],
+      ["`NullPointerException` in the test", "Mocks were not created", "`@ExtendWith(MockitoExtension.class)`"] ] } } ] },
+  { h: "Static, final, constructors", b: [
+    { p: "Since Mockito 5 the default can mock final classes and static methods (`mockStatic`, inside try-with-resources). It works, but it is a sign. Better: pass a `Clock` instead of mocking `LocalDate.now()`." },
+    { note: "`verify` on everything makes the test a copy of the code. Verify only calls with an **effect outside**: money, mail, events." } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["What does `@InjectMocks` do?", "It creates the object under test and passes the mocks in, by constructor first. With one constructor, plain `new` is just as easy and clearer."],
+    ["How do you make a mock throw?", "`when(x.call()).thenThrow(...)`, or `doThrow(...).when(x).call()` for void methods."],
+    ["How do you check the argument of a call?", "`verify` with the value, `argThat` with a condition, or an `ArgumentCaptor` to look at it afterwards."],
+    ["Why did you get `UnnecessaryStubbingException`?", "A `when(...)` was never used. Strict stubs tell you to remove it, so tests stay honest."],
+    ["Can Mockito mock static methods?", "Yes, with `mockStatic` in a try block. But first ask whether the static call should be passed in instead.", 2],
+    ["What is `thenAnswer` for?", "When the answer depends on the arguments, for example return what was saved.", 2],
+    ["What is wrong with a mock that returns a mock?", "The class reaches through one object to another. Ask the first object for what you need, or return a real value.", 2] ] } ] } ] },
+
+{ id: "testable", t: "Code That Is Easy to Test", gist: "Pass things in, separate thinking from doing, control time.", s: [
+  { h: "What makes it hard", b: [
+    { tb: { hd: ["Hard", "Easy"], rows: [
+      ["`new PaymentClient()` inside the method", "Pass it to the constructor"],
+      ["`LocalDate.now()` in the logic", "Pass a `Clock`"],
+      ["Static helper that calls the network", "An interface with one method"],
+      ["Rules mixed with SQL and HTTP", "Pure rules in one class, calls at the edge"],
+      ["Singleton with state", "One object, made at the start and passed in"] ] } } ] },
+  { h: "Control the time", b: [
+    { cap: "OfferTest.java", code:
+`class Offer {
+    private final Clock clock;
+    Offer(Clock clock) { this.clock = clock; }
+    boolean open(LocalDate last) { return !LocalDate.now(clock).isAfter(last); }
+}
+
+class OfferTest {
+    static final ZoneId INDIA = ZoneId.of("Asia/Kolkata");
+    static Offer at(String instant) { return new Offer(Clock.fixed(Instant.parse(instant), INDIA)); }
+
+    @Test void isOpenUntilTheLastSecondOfTheDay() {
+        assertTrue(at("2026-03-31T18:29:59Z").open(LocalDate.of(2026, 3, 31)));     // 23:59:59 in India
+    }
+    @Test void isClosedAtMidnight() {
+        assertFalse(at("2026-03-31T18:30:00Z").open(LocalDate.of(2026, 3, 31)));    // 00:00 next day
+    }
+}` } ] },
+  { h: "Thinking inside, doing outside", b: [
+    { p: "Put decisions into functions that only take values and return values. Around them a thin shell loads and saves. The inside needs no mocks at all." },
+    { flow: ["Load from the database", "Pure function decides", "Save and send"], cap: "Functional core, imperative shell" } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["How does dependency injection help testing?", "You can pass in a fake or a mock in place of the real payment client, without changing the class."],
+    ["How do you test code that uses the current time?", "Inject a `Clock`. In the test use `Clock.fixed` and choose the moment, such as one second before midnight."],
+    ["How do you test random behaviour?", "Pass in the `Random` with a fixed seed, or check a rule that is always true."],
+    ["Field injection or constructor injection?", "Constructor: the class shows what it needs, fields can be final, and a test can simply call `new`."],
+    ["You inherit a 2,000-line class without tests. Where do you start?", "Write tests for what it does **today**, find a place to cut a dependency, then change small pieces.", 2],
+    ["What does “functional core” mean?", "All decisions are in pure functions, and input and output stay in a thin layer around them. The core is tested without mocks.", 2] ] } ] } ] },
+
+{ id: "tdd", t: "TDD & BDD", gist: "Red, green, refactor, with a small worked example.", s: [
+  { h: "The loop", b: [
+    { flow: ["Red: write a small failing test", "Green: the simplest code that passes", "Refactor: clean up", "Repeat"], cap: "A few minutes per round" },
+    { p: "Seeing it **red first** matters: it proves that the test can fail." } ] },
+  { h: "Worked example: password rule", b: [
+    { tb: { hd: ["Round", "New test", "Code after it"], rows: [
+      ["1", "“abc” is too short", "`return s.length() >= 8;`"],
+      ["2", "“abcdefgh” needs a digit", "`&& s.chars().anyMatch(Character::isDigit)`"],
+      ["3", "“abcdefg1” is fine", "Already green"],
+      ["4", "null is refused", "`s != null &&` in front"] ] } },
+    { cap: "PasswordTest.java", code:
+`class Password {
+    static boolean ok(String s) {
+        return s != null && s.length() >= 8 && s.chars().anyMatch(Character::isDigit);
+    }
+}
+
+class PasswordTest {
+    @ParameterizedTest @NullAndEmptySource
+    @ValueSource(strings = {"abc", "abc1", "abcdefgh"})
+    void refuses(String weak) { assertFalse(Password.ok(weak)); }
+
+    @Test void acceptsEightCharactersWithADigit() { assertTrue(Password.ok("abcdefg1")); }
+}` } ] },
+  { h: "BDD", b: [
+    { p: "**Behaviour-driven development** starts from examples that business people can read. Tools such as Cucumber can run them." },
+    { cap: "refund.feature", l: "txt", code:
+`Scenario: Refund within 7 days
+  Given Asha bought a book 3 days ago
+  When she asks for a refund
+  Then she gets the full price back` },
+    { note: "The value is the **talk about examples**, not the tool. If nobody from the business reads the files, plain JUnit is simpler." } ] },
+  { h: "When it fits", b: [
+    { tb: { hd: ["Good for", "Less useful for"], rows: [
+      ["Clear rules: price, tax, validation", "Trying out a new idea"],
+      ["Fixing a bug: first a test that shows it", "Layout and look"],
+      ["Changing old code", "Code that only connects libraries"] ] } } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["What is TDD?", "Write a failing test, make it pass with simple code, then clean up. Repeat in small steps."],
+    ["What are the benefits?", "Small steps, simple design, and every line has a test. You think about the use before the inside."],
+    ["Do you always use TDD?", "An honest answer: for rules and bug fixes, yes. For experiments I write the tests right after I know the direction."],
+    ["TDD vs BDD?", "TDD is a way for developers to write code. BDD describes behaviour with the business, in words everyone understands."],
+    ["How do you fix a bug the TDD way?", "First write a test that fails because of the bug. Fix it. The test stays and stops the bug from coming back."],
+    ["What are the critics’ points?", "It can lead to tests tied to small details and to many mocks. Test behaviour through stable entry points.", 2] ] } ] } ] },
+{ id: "integration", g: "Integration & beyond", t: "Integration Tests & Testcontainers", gist: "Real database, real broker, and a stand-in for other companies’ APIs.", s: [
+  { h: "What only an integration test finds", b: [
+    { ul: ["A wrong column name or a query that works only in H2", "A missing index or constraint", "JSON that maps to `null` without any message", "A transaction that does not roll back", "A migration that fails on existing data"] } ] },
+  { h: "What to use for each neighbour", b: [
+    { tb: { hd: ["Neighbour", "In the test"], rows: [
+      ["PostgreSQL, Redis, Kafka", "The real thing with Testcontainers"],
+      ["Another company’s API", "WireMock: a local server with answers you choose"],
+      ["Another team’s service", "WireMock, plus a contract test"],
+      ["Mail", "A test mail server such as Mailpit"],
+      ["AWS", "LocalStack, or a small wrapper that you replace"] ] } } ] },
+  { h: "Clean data for each test", b: [
+    { tb: { hd: ["Way", "Good", "Careful"], rows: [
+      ["Roll back after each test", "Quick", "Hides problems at commit, and does not work if the app uses its own thread"],
+      ["Empty the tables before each test", "Realistic", "A bit slower"],
+      ["Own data for each test (random IDs)", "Tests can run side by side", "Do not check “the table has 3 rows”"] ] } },
+    { note: "Clean **before** the test, not after. If a test fails, you can still look at its data." } ] },
+  { h: "A stand-in HTTP server, no library", b: [
+    { cap: "RatesTest.java", code:
+`class Rates {                                             // the client we want to test
+    private final java.net.http.HttpClient http = java.net.http.HttpClient.newHttpClient();
+    private final String base;
+    Rates(String base) { this.base = base; }
+
+    double usd() {
+        try {
+            var req = java.net.http.HttpRequest.newBuilder(java.net.URI.create(base + "/usd"))
+                    .timeout(Duration.ofMillis(300)).build();
+            var res = http.send(req, java.net.http.HttpResponse.BodyHandlers.ofString());
+            if (res.statusCode() != 200) throw new IllegalStateException("status " + res.statusCode());
+            return Double.parseDouble(res.body());
+        } catch (java.io.IOException e) { throw new IllegalStateException("no answer", e);
+        } catch (InterruptedException e) { Thread.currentThread().interrupt(); throw new IllegalStateException(e); }
+    }
+}
+
+class RatesTest {
+    com.sun.net.httpserver.HttpServer server;
+
+    Rates answering(int status, String body, long delayMs) throws Exception {
+        server = com.sun.net.httpserver.HttpServer.create(new java.net.InetSocketAddress("127.0.0.1", 0), 0);
+        server.createContext("/usd", x -> {
+            try { Thread.sleep(delayMs); } catch (InterruptedException e) { return; }
+            x.sendResponseHeaders(status, body.length());
+            x.getResponseBody().write(body.getBytes());
+            x.close();
+        });
+        server.start();
+        return new Rates("http://127.0.0.1:" + server.getAddress().getPort());
+    }
+    @AfterEach void stop() { server.stop(0); }
+
+    @Test void readsTheRate() throws Exception { assertEquals(83.5, answering(200, "83.5", 0).usd()); }
+    @Test void reportsAnError() throws Exception {
+        var rates = answering(503, "busy", 0);
+        assertEquals("status 503", assertThrows(IllegalStateException.class, rates::usd).getMessage());
+    }
+    @Test void givesUpWhenItIsSlow() throws Exception {
+        var rates = answering(200, "83.5", 900);
+        assertEquals("no answer", assertThrows(IllegalStateException.class, rates::usd).getMessage());
+    }
+}` },
+    { p: "The two bad cases are the reason for this test. With WireMock you write the same in fewer lines." } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["Why Testcontainers and not H2?", "H2 is another database: other SQL, types and locks. A container runs the same engine as production."],
+    ["How do you test code that calls a payment company?", "Against a local stand-in such as WireMock: success, refusal, 500, slow answer and broken JSON. Plus a few checks in their sandbox."],
+    ["How do you keep integration tests quick?", "Start containers once for the whole run, share the Spring context, run in parallel, and keep pure logic in unit tests."],
+    ["How do you reset the database between tests?", "Empty the tables before each test, roll back, or give each test its own data."],
+    ["The test passes with `@Transactional`, but production fails. Why?", "The test never commits. So deferred constraints, lazy loading outside the transaction and after-commit events are not tested.", 2],
+    ["How do you test a database migration?", "Run all migrations in a container that has data like production. Check that the old app version still works with the new tables.", 2] ] } ] } ] },
+
+{ id: "apitests", t: "API Testing", gist: "What to check for each endpoint, beyond “it returns 200”.", s: [
+  { h: "The checklist", b: [
+    { tb: { hd: ["Area", "Check"], rows: [
+      ["Success", "Status, body, headers, and that the data was **really saved**"],
+      ["Input", "Missing, empty, too long, wrong type, unknown field"],
+      ["Who", "No token: 401. Wrong role: 403. **Another user’s ID**: 403 or 404"],
+      ["Not there", "404 with a useful body"],
+      ["Twice", "Same POST again, same PUT again"],
+      ["Lists", "Empty, last page, size 0, huge size, sorting"],
+      ["Errors", "One format, and no stack trace"],
+      ["Limits", "429 when there are too many"] ] } },
+    { note: "Most forgotten and most dangerous: log in as Asha and ask for **Ravi’s** order." } ] },
+  { h: "With REST Assured", b: [
+    { cap: "Reads like a sentence", code:
+`given()
+    .header("Authorization", "Bearer " + ashasToken)
+    .contentType("application/json")
+    .body("""
+          {"item": "pen", "quantity": 2}
+          """)
+.when()
+    .post("/orders")
+.then()
+    .statusCode(201)
+    .header("Location", startsWith("/orders/"))
+    .body("status", equalTo("PENDING"));` } ] },
+  { h: "Quick check by hand", b: [
+    { cap: "Terminal", l: "sh", code:
+`curl -i -X POST localhost:8080/orders \\
+  -H 'Content-Type: application/json' \\
+  -d '{"item":"pen","quantity":0}'
+# expect: HTTP/1.1 400 and a message that names "quantity"` },
+    { p: "Postman or Bruno are fine for trying things out. Tests that protect you must run in the **pipeline**." } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["How do you test a REST API?", "Status, body and headers for the good case, then wrong input, missing rights, not found, repeated calls and limits."],
+    ["PUT is called twice. What do you check?", "The state is the same as after one call, and no second row or event was created."],
+    ["What is an IDOR bug, and how do you test for it?", "You change the ID in the URL and see another user’s data. Test each endpoint with a second user’s token."],
+    ["MockMvc or REST Assured?", "MockMvc calls the controller inside the JVM without a network. REST Assured talks real HTTP to a running app."],
+    ["How do you test an endpoint that answers 202 and works later?", "Send it, then ask the status until it is finished, with a time limit. No fixed sleep.", 2],
+    ["How do you check that you did not break the API by accident?", "Compare the OpenAPI file with the last release in the pipeline, and run the contract tests of your consumers.", 2] ] } ] } ] },
+
+{ id: "contracts", t: "Contract Tests Between Services", gist: "Find a broken API before it is released, without starting everything.", s: [
+  { h: "The gap", b: [
+    { p: "The consumer tests against a stub it wrote itself. The provider renames a field. **Both builds are green, production is red.** A contract closes this gap, because both sides test against the same file." },
+    { flow: ["Consumer test writes what it needs", "Contract file", "Broker stores it", "Provider build replays it", "Safe to release?"], cap: "Consumer-driven contracts, as in Pact" } ] },
+  { h: "What goes in", b: [
+    { tb: { hd: ["Good", "Too strict"], rows: [
+      ["Only the fields I really read", "The full response"],
+      ["`id` is a number", "`id` is 42"],
+      ["A 404 has a `code`", "The exact error text"] ] } },
+    { p: "It checks the **shape** of the talk, not whether the provider’s business rules are right. Those tests stay with the provider." } ] },
+  { h: "Tools", b: [
+    { tb: { hd: ["", "Pact", "Spring Cloud Contract"], rows: [
+      ["Written by", "The consumer", "Usually on the provider’s side"],
+      ["Languages", "Many", "Mainly JVM"],
+      ["Consumer gets", "A mock server", "Ready-made WireMock stubs"] ] } },
+    { p: "It works for events as well: the contract then describes the message on the topic." } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["What is a contract test?", "A check that consumer and provider agree on requests and answers, run on each side alone."],
+    ["Contract test vs end-to-end test?", "A contract test runs in seconds without starting other services. End-to-end checks the whole path, but is slow and breaks for many reasons."],
+    ["What does consumer-driven mean?", "The consumer writes what it needs, and the provider must pass it. So the provider knows what it may change.", 2],
+    ["What does a contract test **not** find?", "Wrong business logic, slow answers, network or configuration problems.", 2],
+    ["The provider wants to remove a field. How does it know that this is safe?", "It runs all consumer contracts. If none uses the field, the build stays green and it can go.", 2] ] } ] } ] },
+
+{ id: "asynctests", t: "Testing Async, Threads & Kafka", gist: "No sleeping. Wait for a condition, and force the race to happen.", s: [
+  { h: "Never sleep, always wait for something", b: [
+    { p: "`Thread.sleep(2000)` is too long on a good day and too short on a bad one. Ask again and again until it is true or time is up." },
+    { cap: "Until.java", code:
+`class Until {
+    static void isTrue(Duration limit, BooleanSupplier check) {
+        long end = System.nanoTime() + limit.toNanos();
+        while (!check.getAsBoolean()) {
+            if (System.nanoTime() > end) throw new AssertionError("not true after " + limit);
+            LockSupport.parkNanos(10_000_000);          // look again in 10 ms
+        }
+    }
+
+    public static void main(String[] args) {
+        var done = new AtomicBoolean();
+        Thread.ofVirtual().start(() -> { LockSupport.parkNanos(50_000_000); done.set(true); });
+        isTrue(Duration.ofSeconds(5), done::get);
+        System.out.println("done");                     // → done
+    }
+}` },
+    { p: "The library **Awaitility** does this with nicer messages: `await().atMost(5, SECONDS).until(...)`." } ] },
+  { h: "Make the race happen", b: [
+    { cap: "SeatsTest.java", code:
+`class Seats {
+    private final AtomicInteger left;
+    Seats(int n) { left = new AtomicInteger(n); }
+    boolean book() { return left.getAndUpdate(n -> n > 0 ? n - 1 : n) > 0; }
+    int left() { return left.get(); }
+}
+
+class SeatsTest {
+    @RepeatedTest(20)
+    void neverSellsMoreThanThereAre() throws Exception {
+        var seats = new Seats(10);
+        int people = 50;
+        var start = new CountDownLatch(1);
+        var sold = new AtomicInteger();
+        try (var pool = Executors.newFixedThreadPool(people)) {
+            for (int i = 0; i < people; i++) pool.submit(() -> {
+                start.await();                          // all wait at the line
+                if (seats.book()) sold.incrementAndGet();
+                return null;
+            });
+            start.countDown();                          // go!
+        }
+        assertEquals(10, sold.get());
+        assertEquals(0, seats.left());
+    }
+}` },
+    { note: "A green run does not prove that code is thread-safe. For hard cases there is **jcstress** from the OpenJDK project." } ] },
+  { h: "Kafka", b: [
+    { tb: { hd: ["Test", "How"], rows: [
+      ["The handler", "A plain method call. No Kafka needed. Most tests go here"],
+      ["Your consumer loop", "`MockConsumer` from the Kafka library"],
+      ["JSON, topic names, retry, dead letters", "Real Kafka in a container"],
+      ["Same event twice", "Send it twice, check that the effect happened once"],
+      ["Broken record", "Send bad JSON, then a good one. The good one must arrive"] ] } } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["How do you test async code?", "Wait for a condition with a time limit, for example with Awaitility. Or join the future. Never use a fixed sleep."],
+    ["How do you test a scheduled job?", "Call the method directly. Test the time rule separately with a fixed clock."],
+    ["How do you test for race conditions?", "Start many threads at the same moment with a latch, repeat it often, and check a rule such as “never more than 10 sold”.", 2],
+    ["How do you prove that nothing was sent?", "You cannot wait forever. Send a second, known event after it and wait for that. If the first had an effect, you would see it by then.", 2],
+    ["How do you test a consumer that must handle duplicates?", "Send the same event ID twice and check one row, one mail, one payment.", 2] ] } ] } ] },
+
+{ id: "e2e", t: "End-to-End & UI Tests", gist: "A few important paths, stable selectors, and Selenium or Playwright.", s: [
+  { h: "Which ones?", b: [
+    { p: "Only what would hurt **today** if it broke: sign up, log in, search, buy, pay. Not every error message of a form. That belongs further down." } ] },
+  { h: "Selenium, Cypress, Playwright", b: [
+    { tb: { hd: ["", "Selenium", "Cypress", "Playwright"], rows: [
+      ["Languages", "Java, Python, JS and more", "JavaScript, TypeScript", "JS, Python, Java, .NET"],
+      ["Waiting", "Mostly yourself", "Automatic", "Automatic"],
+      ["Browsers", "All, also real old ones", "Chrome family, Firefox, WebKit (experimental)", "Chromium, Firefox, WebKit"],
+      ["Strong at", "Large, existing test suites", "Friendly for frontend teams", "Speed, parallel runs, traces"] ] } } ] },
+  { h: "Make them stable", b: [
+    { ul: ["Find elements like a user: by **role and text**, or by `data-testid`. Not by CSS class or position.", "Wait for something visible, never for seconds.", "Prepare data through the API, not by clicking.", "Each test makes its own user.", "Save a screenshot and a trace when it fails."] },
+    { terms: [
+      ["Page object", "A class that knows the elements of one screen, so a change on it is repaired in one place."],
+      ["Implicit wait", "One general time for finding every element."],
+      ["Explicit wait", "Hold on until one certain condition is true, such as “button can be clicked”."],
+      ["Headless", "The browser runs without a window, as in a pipeline."] ] } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["How many end-to-end tests do you need?", "Few: the main paths of the business. They are slow and break for many reasons."],
+    ["What is the page object pattern?", "One class per page with its elements and actions. Tests use methods such as `loginAs(user)`."],
+    ["Implicit vs explicit wait in Selenium?", "Implicit applies to every search for an element. Explicit waits for one condition. Do not mix them, the times can add up."],
+    ["What is a good selector?", "Role and visible text, or a `data-testid`. Not a long XPath, because it breaks with every layout change."],
+    ["Selenium or Playwright for a new project?", "Often Playwright: it waits by itself, runs in parallel and records a trace. Selenium if you need its languages, browsers or existing tests.", 2],
+    ["End-to-end tests take 50 minutes. What do you do?", "Run them in parallel, delete doubles, move details to lower levels, and run only the main paths on each pull request.", 2] ] } ] } ] },
+
+{ id: "flaky", t: "Flaky Tests", gist: "Green, red, green without a change. Causes and cures.", s: [
+  { h: "Usual causes", b: [
+    { tb: { hd: ["Cause", "Sign", "Cure"], rows: [
+      ["Fixed sleep", "Fails when the machine is busy", "Wait for a condition"],
+      ["Shared data", "Fails only together with others", "Own data per test"],
+      ["Order", "Passes alone, fails in the suite", "Clean up, use random order"],
+      ["Time", "Fails at midnight or month end", "Fixed clock"],
+      ["Order of a `HashMap` or of rows without `ORDER BY`", "Same items, other order", "Sort, or compare without order"],
+      ["Real network", "Fails when others have problems", "Local stand-in"],
+      ["Fixed port", "“Address in use”", "Port 0"] ] } } ] },
+  { h: "What to do", b: [
+    { ol: ["**Do not just press “run again”.** It might be a real race in your product.", "Take it out of the blocking set the same day, with a ticket, an owner and a date.", "Repeat it 100 times, alone and with the others.", "Fix the cause, then put it back.", "Not fixed by the date? Delete it, or write it again on a lower level."] },
+    { cap: "One bad test in a hundred runs", code:
+`double each = 0.99;                                       // passes 99% of the time
+System.out.printf("%.0f%%%n", Math.pow(each, 50) * 100);  // → 61%` },
+    { p: "50 such tests, and only 61% of the builds are green, although nothing is broken. After that nobody trusts red any more." } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["What is a flaky test?", "One that passes and fails without any change in the code."],
+    ["What are common causes?", "Sleeps, shared data, test order, the current time, real networks and unsorted results."],
+    ["A test fails only in the pipeline, not on your laptop. How do you look for it?", "Compare speed, time zone, language, parallel runs and order. Repeat it with fewer CPUs and look at the saved logs."],
+    ["Is it fine to retry failed tests automatically?", "As a short-term help, if every retry is counted and visible. Otherwise it hides real bugs.", 2],
+    ["How do you bring down flakiness in a big suite?", "Measure it per test, fix or remove the worst ten, set a time limit for quarantine, and repeat new tests many times before they are merged.", 2] ] } ] } ] },
+
+{ id: "coverage", t: "Coverage & Mutation Testing", gist: "What the percentage says, and what it hides.", s: [
+  { h: "Kinds of coverage", b: [
+    { terms: [
+      ["Line coverage", "How much of the code ran at least once."],
+      ["Branch coverage", "Share of `if` outcomes that were taken, both true and false."],
+      ["Mutation score", "Share of small planted bugs that your tests noticed."] ] },
+    { cap: "100% covered, and still useless", code:
+`static int price(int n) { return n > 10 ? n * 90 : n * 100; }
+
+public static void main(String[] args) {
+    price(5); price(20);                       // every line and branch ran, nothing was checked
+    System.out.println(price(10));             // → 1000
+    System.out.println(price(11));             // → 990
+}` },
+    { p: "Change `>` to `>=` and the first line of `main` is still happy. Only a check at **10** finds it." } ] },
+  { h: "Mutation testing", b: [
+    { flow: ["Tool changes > to >=", "Runs your tests", "Red: the mutant is killed", "Green: it survived, a check is missing"], cap: "In Java: PIT (pitest)" },
+    { p: "It is slow, so run it only on changed code or on the most important package." } ] },
+  { h: "Use the number well", b: [
+    { ul: ["Look at what is **not** covered: is it important?", "A rule for **new code** (for example 80%) is better than one for everything.", "Never write tests only for the number. You get tests without checks.", "Leave out generated code and simple data classes."] } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["What is a good coverage number?", "There is none for all. 70 to 80% is common. It matters more that the risky code is covered and really checked."],
+    ["Line vs branch coverage?", "An `if` without `else` can have all lines covered while the false case never ran. Branch coverage shows that."],
+    ["Does 100% coverage mean no bugs?", "No. It means the lines ran, not that the results were checked, and it knows nothing about missing code."],
+    ["What is mutation testing?", "A tool puts small bugs into the code and looks whether your tests turn red. If not, a check is missing.", 2],
+    ["Your manager wants 95% coverage. What do you say?", "Suggest a goal that helps: new code well covered, branches of the critical parts, and fewer bugs in production as the real measure.", 2] ] } ] } ] },
+
+{ id: "load", t: "Performance & Load Testing", gist: "Load, stress, spike, soak, and reading p99 correctly.", s: [
+  { h: "Kinds", b: [
+    { tb: { hd: ["Test", "Question it answers"], term: true, k: "Which performance test?", rows: [
+      ["Load test", "Does it hold the traffic we expect?"],
+      ["Stress test", "Where does it break, and how does it recover?"],
+      ["Spike test", "What if ten times more people come in one minute?"],
+      ["Soak test", "Does it still run well after 12 hours? Finds memory leaks"],
+      ["Benchmark", "How quick is this one method? JMH in Java"] ] } } ] },
+  { h: "Average hides pain", b: [
+    { cap: "Percentiles", code:
+`static long percentile(long[] sorted, double p) {
+    return sorted[(int) Math.ceil(p / 100 * sorted.length) - 1];
+}
+public static void main(String[] args) {
+    long[] ms = new long[100];
+    Arrays.fill(ms, 50);
+    for (int i = 95; i < 100; i++) ms[i] = 3000;               // 5 slow ones
+    System.out.println(Arrays.stream(ms).average().orElse(0)); // → 197.5
+    System.out.println(percentile(ms, 50));                    // → 50
+    System.out.println(percentile(ms, 95));                    // → 50
+    System.out.println(percentile(ms, 99));                    // → 3000
+}` },
+    { p: "The average says 197 ms, which **nobody** experienced. p99 shows that some wait 3 seconds. And you cannot average the p99 of several servers." } ] },
+  { h: "How many users?", b: [
+    { p: "**Little’s law:** requests in the system = rate × time. 200 per second at 0.25 seconds each means 50 at the same time." },
+    { cap: "load.js for k6", l: "txt", code:
+`import http from 'k6/http';
+import { check } from 'k6';
+
+export const options = {
+  scenarios: { steady: { executor: 'constant-arrival-rate', rate: 200, timeUnit: '1s',
+                         duration: '5m', preAllocatedVUs: 100, maxVUs: 500 } },
+  thresholds: { http_req_duration: ['p(99)<500'], http_req_failed: ['rate<0.01'] },
+};
+export default function () {
+  check(http.get('https://staging.example/orders/1'), { ok: r => r.status === 200 });
+}` },
+    { note: "Use a fixed **arrival rate**. If each virtual user waits for its answer before sending the next, a slow server gets fewer requests, and the result looks much too good (coordinated omission)." } ] },
+  { h: "Do it right", b: [
+    { ul: ["Data like in production. 100 rows are always quick.", "Warm up first: JIT, caches, pools.", "Watch the server too: CPU, pool, slow queries.", "Change one thing at a time.", "Never test someone else’s system, or production, without permission."] } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["Load vs stress test?", "Load: the expected traffic. Stress: more and more until it breaks, to see the limit and the recovery."],
+    ["What is p99?", "99% of requests were this quick or quicker. One in a hundred was slower."],
+    ["Which tools do you know?", "k6, Gatling, JMeter and Locust for load. JMH for single Java methods."],
+    ["What does a soak test find?", "Slow problems: memory leaks, connections that are not returned, disks filling up with logs."],
+    ["What is coordinated omission?", "The test tool waits for slow answers and so sends less just when it is slow. The worst times are missing. Use a fixed arrival rate.", 2],
+    ["How do you find the bottleneck in a load test?", "Raise the load until the rate stops growing. See what is full at that moment: CPU, pool, database or a lock.", 2],
+    ["Why is timing with `System.nanoTime` around a method not enough?", "The JIT, warm-up and dead code removal change the result. JMH takes care of them.", 2] ] } ] } ] },
+
+{ id: "types", g: "In a real team", t: "Smoke, Sanity, Regression & More", gist: "The names of tests, and the life of a bug.", s: [
+  { h: "Names", b: [
+    { tb: { hd: ["Name", "Means"], term: true, k: "What is this test called?", rows: [
+      ["Smoke test", "Does it start, and do the main things work at all? A few minutes after a deployment"],
+      ["Sanity test", "A narrow, quick look at one area that was just changed"],
+      ["Regression test", "Does everything that worked before still work?"],
+      ["Exploratory testing", "A person looks around without a script, with curiosity"],
+      ["User acceptance test", "The customer checks whether it does what they need"],
+      ["Alpha test", "People inside the company try it"],
+      ["Beta test", "Selected real users try it"],
+      ["A/B test", "Two versions for two groups: which one works better?"] ] } } ] },
+  { h: "Severity or priority", b: [
+    { tb: { hd: ["Example", "Severity (how bad)", "Priority (how soon)"], rows: [
+      ["Company name wrong on the home page", "Low", "High"],
+      ["Crash in a report used once a year", "High", "Low"],
+      ["Payment fails", "High", "High"],
+      ["Icon two pixels off", "Low", "Low"] ] } } ] },
+  { h: "The life of a bug", b: [
+    { flow: ["New", "Assigned", "Fixed", "Retested", "Closed"], cap: "Or: rejected, duplicate, postponed, opened again" },
+    { cap: "A bug report people like", l: "txt", code:
+`Title:     Refund button does nothing for orders paid by UPI
+Steps:     1. Log in as test user 7
+           2. Open an order paid by UPI
+           3. Press "Refund"
+Expected:  A dialog to confirm
+Actual:    Nothing. Console: TypeError in refund.js
+Where:     Staging, build 4182, Chrome 140, Android
+How often: 5 of 5. Card payments work` } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["Smoke vs sanity testing?", "Smoke: broad and shallow, does the build work at all? Sanity: narrow, does this one change work?"],
+    ["What is regression testing?", "Running earlier tests again after a change, to make sure nothing old is broken. Best done automatically."],
+    ["Severity vs priority?", "Severity is how much damage it does. Priority is how soon it must be fixed."],
+    ["What belongs in a good bug report?", "Clear title, steps, expected and actual result, place and version, how often, and a screenshot or log."],
+    ["A tester finds a bug, but you cannot repeat it. What do you do?", "Ask for data, account, time and version, look into the logs of that moment, and try it together. Do not close it with “works for me”."],
+    ["When do you stop testing?", "When the risks you agreed on are covered, no serious bugs are open, and new tests hardly find anything. Never because it is perfect."] ] } ] } ] },
+
+{ id: "pipeline", t: "Tests in the CI Pipeline", gist: "What runs when, quality gates, and releasing with little risk.", s: [
+  { h: "What runs when", b: [
+    { flow: ["Compile, lint", "Unit tests", "Integration and contract", "Build image, scan", "Deploy to staging, smoke", "Canary in production"], cap: "Quick checks first, so mistakes show up early" },
+    { tb: { hd: ["Moment", "Run", "Time limit"], rows: [
+      ["Before you push", "Unit tests of the part you changed", "1 minute"],
+      ["Pull request", "Unit, integration, contract", "10 minutes"],
+      ["After merging", "All, plus a few end-to-end tests", "20 to 30 minutes"],
+      ["At night", "Load, long end-to-end, mutation", "Hours"] ] } } ] },
+  { h: "Quality gates", b: [
+    { ul: ["All tests green, none skipped without a reason", "Coverage of **new** code", "No known serious holes in libraries", "One review", "Migration tested against the old app version"] } ] },
+  { h: "Test in production, carefully", b: [
+    { terms: [
+      ["Feature flag", "Code is live but switched off. Turn it on for a few people."],
+      ["Canary release", "1% of users get the new version. Watch, then go on or go back."],
+      ["Synthetic monitoring", "A robot does the main path every few minutes and raises an alarm."],
+      ["Shadow traffic", "Copy real requests to the new version, and throw its answers away."] ] },
+    { note: "With shadow traffic, make sure the new version cannot send mails or take money a second time." } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["Which tests run on a pull request?", "Compile, lint, unit, integration and contract tests, in about ten minutes. Long tests run later."],
+    ["What is a quality gate?", "A rule that must be met before the code goes on, such as green tests and coverage of new code."],
+    ["What does “shift left” mean?", "Test and check security earlier: in the design, on your laptop, in the pull request. A bug found early is cheap."],
+    ["The build takes 40 minutes. How do you make it quicker?", "Measure the steps, run tests in parallel, cache dependencies and images, share the Spring context, and move long tests to later.", 2],
+    ["How do you test in production safely?", "Feature flags, a canary with automatic rollback, synthetic checks, and test accounts that are marked in the data.", 2],
+    ["Main is red and the release is today. What do you do?", "Nobody merges. Revert the last change if it is not fixed in minutes, and look for the cause afterwards.", 2] ] } ] } ] },
+
+{ id: "legacy", t: "Old Code Without Tests", gist: "How to change it without fear.", s: [
+  { h: "The steps", b: [
+    { ol: ["Find the place you must change. Not the whole system.", "Write **characterization tests**: they record what the code does today, even if it is strange.", "Cut one dependency, so the part can run in a test.", "Make your change with a new test.", "Clean up a little. Stop there."] } ] },
+  { h: "Record what it does", b: [
+    { cap: "LegacyTest.java", code:
+`class Legacy {                                            // nobody knows why, but customers depend on it
+    static String label(int code, boolean vip) {
+        String s = code < 0 ? "?" : code % 3 == 0 ? "A" : "B";
+        if (vip && code > 9) s += "*";
+        return s;
+    }
+}
+
+class LegacyTest {
+    static final String TODAY = "-1:? 0:A 3:A 4:B 9:A 10:B* 12:A*";       // copied from the first run
+
+    @Test void stillDoesWhatItDidBefore() {
+        String now = IntStream.of(-1, 0, 3, 4, 9, 10, 12)
+                .mapToObj(c -> c + ":" + Legacy.label(c, true)).collect(Collectors.joining(" "));
+        assertEquals(TODAY, now);
+    }
+}` },
+    { p: "For large outputs, save the first result to a file and compare with it. This is called **approval** or **golden master** testing." } ] },
+  { h: "Cut a dependency", b: [
+    { tb: { hd: ["Problem", "Small, safe cut"], rows: [
+      ["`new Mailer()` inside a method", "Move it to a second constructor parameter, and keep the old constructor"],
+      ["A static call", "Wrap it in a protected method and override that in the test"],
+      ["Huge method", "Pull out the part without side effects"],
+      ["You must add something", "Write it as a **new** tested method and call it from the old one"] ] } } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["How do you add tests to old code?", "Start where you must change something. Record today’s behaviour, cut a dependency, then change in small steps."],
+    ["What is a characterization test?", "A test that writes down what the code does now, not what it should do. It warns you if you change behaviour by accident."],
+    ["While testing you find an old bug. Do you fix it?", "Not silently. Someone may depend on it. Write it down, ask, and fix it in a separate change.", 2],
+    ["Rewrite or refactor?", "Usually refactor in pieces, with tests around it. A rewrite takes longer than planned and loses old, forgotten rules.", 2] ] } ] } ] },
+
+{ id: "scenarios", t: "“How Would You Test This?”", gist: "Classic questions with an order you can always use.", s: [
+  { h: "A shape for every answer", b: [
+    { ol: ["**Ask:** who uses it, what matters most, which limits?", "**Main path** first.", "**Wrong and empty** input, then borders.", "**Trouble:** network gone, twice at once, half finished.", "**Not functional:** speed, security, access for everyone, languages.", "**What first**, if there is little time?"] } ] },
+  { h: "An ATM", b: [
+    { tb: { hd: ["Area", "Cases"], rows: [
+      ["Main path", "Right PIN, take 2,000, balance goes down by 2,000, receipt"],
+      ["Input", "Wrong PIN three times, amount not a multiple of 100, more than the balance, daily limit"],
+      ["Trouble", "Money comes out but the network breaks: is it booked once? Machine is empty. Card is left inside"],
+      ["At once", "Same account at two machines in the same second"],
+      ["Security", "PIN not shown, session ends after waiting"] ] } } ] },
+  { h: "A URL shortener", b: [
+    { tb: { hd: ["Level", "Tests"], rows: [
+      ["Unit", "Code has only allowed letters, same input rule, bad URLs refused"],
+      ["Integration", "Save and find again, unique constraint on a clash, expiry"],
+      ["API", "301 or 302 with the right `Location`, 404 for unknown, 410 for expired"],
+      ["Load", "Reads at the expected peak, one very popular link"],
+      ["Security", "`javascript:` links refused, limits per user, codes hard to guess"] ] } } ] },
+  { h: "SDE-2: a test plan for payments", b: [
+    { ul: ["**Biggest risks first:** charged twice, charged but no order, wrong amount.", "**Unit:** amounts, rounding, state changes that are not allowed.", "**Integration:** same idempotency key twice, callback before the answer, callback twice, provider times out.", "**Contract:** with the provider’s API and with the order service.", "**Every night:** compare our records with the provider’s. This is a test that never ends.", "**Release:** flag, 1% of users, alarm on failed payments, a clear way back."] } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["How would you test a pen?", "Ask who uses it. Then: writes at once, how long, on different paper, upside down, after a fall, leaks in a pocket, safe for children."],
+    ["How would you test a search box?", "Hit, no hit, empty, one letter, special characters, very long text, upper and lower case, other languages, speed while typing, results in a sensible order."],
+    ["How would you test a file upload?", "Allowed and forbidden types, empty, too big, broken file, double name, wrong extension, connection lost halfway, virus test file, two at once."],
+    ["You have one day to test a release. What do you do?", "List the risks with the team, run the automatic tests, test the main paths and the changed parts, say clearly what was **not** tested, and release to a few users first."],
+    ["How would you set up testing for a new service?", "Unit tests for rules, integration tests with real databases in containers, contracts with neighbours, a few smoke tests after release, all in the pipeline from day one.", 2],
+    ["How do you test that a payment is never made twice?", "Same key twice, two requests at the same moment, timeout and retry, callback twice. Then check one charge at the stand-in provider and one row in the database.", 2],
+    ["A bug reached production. What do you change in the tests?", "Write a test on the lowest level that could have found it. Then ask which other bugs of this kind are possible, and why nobody noticed earlier.", 2] ] } ] } ] },
+];
+
+// Quiz questions of their own: { topic id: [[question, right answer, wrong, wrong, wrong]] }.
+const QUIZ = {
+good: [["Which test name is best?", "refusesNegativePrices", "test1", "cartTest", "shouldWork"],
+  ["What does the R in FIRST stand for?", "Repeatable", "Readable", "Random", "Robust"],
+  ["Which test breaks with every clean-up?", "One that checks how often an inner method was called", "One that checks the total", "One that checks the message of an error", "One that checks the saved row"]],
+cases: [["Allowed age: 18 to 60. Which values test the lower border?", "17 and 18", "0 and 100", "30 and 40", "18 and 60"],
+  ["Several conditions decide together. Which tool helps?", "A decision table", "A load test", "A mock", "A coverage report"],
+  ["A property-based test checks…", "a rule that is true for all inputs", "one example", "the speed", "private fields"]],
+mockitodeep: [["`verify(x).send(any(), \"a\")` fails with InvalidUseOfMatchers. Fix?", "Use eq(\"a\")", "Remove any() and use null", "Add times(1)", "Make send() static"],
+  ["UnnecessaryStubbingException. What do you do?", "Delete the stubbing that is not used", "Switch to lenient", "Add verify", "Mock more classes"],
+  ["What does an unstubbed mock return for an `int`?", "0", "null", "-1", "An exception"]],
+testable: [["The code calls `LocalDate.now()`. How do you make it easy to test?", "Pass in a Clock", "Run the test at midnight", "Change the system time", "Sleep"],
+  ["Where should decisions live?", "In pure functions", "In the controller", "In SQL strings", "In static fields"],
+  ["Which injection makes tests simplest?", "Constructor", "Field", "Static", "None"]],
+tdd: [["What is the order in TDD?", "Red, green, refactor", "Green, red, refactor", "Refactor, red, green", "Red, refactor, green"],
+  ["Why see the test fail first?", "It proves that the test can fail", "It is a tradition", "It is quicker", "It raises coverage"],
+  ["You fix a bug. What comes first?", "A test that shows the bug", "The fix", "A release", "A new branch name"]],
+integration: [["Production uses PostgreSQL. What do you use in integration tests?", "PostgreSQL in a container", "H2", "A HashMap", "A mocked JDBC driver"],
+  ["When is it best to clean the tables?", "Before each test", "After each test", "Once a week", "Never"],
+  ["Your code calls another company’s API. In your tests?", "A local stand-in server", "Their production system", "Nothing, skip it", "A database"]],
+apitests: [["Logged in as Asha, you ask for Ravi’s order. Expected?", "403 or 404", "200", "500", "201"],
+  ["No token at all. Which status?", "401", "403", "404", "400"],
+  ["What should a second identical PUT do?", "Leave the same state", "Create a second row", "Return 500", "Delete the row"]],
+contracts: [["Both builds are green, production is broken after a renamed field. What was missing?", "A contract test", "A unit test of the getter", "A load test", "More coverage"],
+  ["What belongs in a consumer’s contract?", "Only the fields it really reads", "The whole answer", "Exact values", "The provider’s tables"],
+  ["Who runs the contract in the provider’s pipeline?", "The provider’s build", "The customer", "The browser", "The database"]],
+asynctests: [["What do you use in place of `Thread.sleep(2000)`?", "Wait for a condition with a time limit", "Sleep for 5 seconds", "No waiting at all", "Run it twice"],
+  ["What does the latch do in a race test?", "Lets all threads start at the same moment", "Makes the code thread-safe", "Counts the errors", "Stops the test"],
+  ["How do you test handling of duplicates?", "Send the same event twice and check one effect", "Send two different events", "Look at the log", "Turn off retries"]],
+flaky: [["A test passes alone but fails in the suite. Likely cause?", "Shared data", "A syntax error", "Too much memory", "A slow editor"],
+  ["Best first step with a flaky test in the pipeline?", "Quarantine it with an owner and a date", "Retry until green, forever", "Ignore it", "Delete all tests"],
+  ["A test fails every last day of the month. Cure?", "A fixed clock", "A longer timeout", "More CPUs", "A retry"]],
+legacy: [["What does a characterization test record?", "What the code does today", "What it should do", "How quick it is", "Who wrote it"],
+  ["`new Mailer()` sits inside a method. Smallest safe cut?", "Pass it in, and keep the old constructor", "Rewrite the class", "Delete the mail", "Test in production"],
+  ["You find an old bug while adding tests. What now?", "Write it down and fix it separately", "Fix it silently", "Forget it", "Remove the test"]],
+scenarios: [["“How would you test an ATM?” What comes first?", "Ask who uses it and what matters most", "List fifty cases", "Talk about Selenium", "Start with the colour"],
+  ["Which payment risk do you test first?", "Charged twice", "Wrong icon", "Slow help page", "Long names"],
+  ["One day left to test. What is most important?", "The biggest risks, and saying what was not tested", "Everything a little", "Only the login", "Writing a long plan"]],
+};
+
+// Topic map: [category, { where: "topic|topic" }]. "hld#caching" points to the topic caching in the hld guide, no # means this guide.
+const MAP = [
+["Foundations", { why: "Test pyramid|Unit vs integration|Verification vs validation|Black box vs white box", good: "FIRST|Arrange, act, assert|Naming", cases: "Boundary values|Equivalence groups|Decision table|Property-based tests", doubles: "Stub vs mock|Fake|Spy" }],
+["Java unit tests", { junitdeep: "Parameterized tests|Nested tests|Extensions|JUnit 4, 5 and 6", mockitodeep: "Argument matchers|thenAnswer|Strict stubs|mockStatic", testable: "Dependency injection|Clock|Pure functions", tdd: "Red, green, refactor|BDD", "java#junit": "JUnit life cycle|Mock vs spy in code" }],
+["Integration", { integration: "Testcontainers|HTTP stand-in|Clean data", apitests: "REST API checklist|REST Assured|IDOR", contracts: "Pact|Consumer-driven contracts", asynctests: "Awaitility|Race conditions|Testing Kafka", "spring-boot#testing": "@WebMvcTest|@DataJpaTest|@SpringBootTest|MockMvc", "spring-boot#kafka": "Kafka tests with Spring" }],
+["System tests", { e2e: "Selenium|Playwright|Page object", flaky: "Flaky tests", load: "Load, stress, soak|p99|k6" }],
+["Process", { types: "Smoke vs sanity|Regression|Severity vs priority|Bug report", coverage: "Coverage|Mutation testing", pipeline: "Quality gates|Canary|Feature flags", legacy: "Characterization tests", scenarios: "Test an ATM|Test a URL shortener|Test plan for payments", "lld#testing": "Testing in a design round", "hld#deployment": "CI/CD and releases" }],
+];
+
+const TITLES = {"hld#deployment": "Deployment, Cloud & Recovery", "java#junit": "JUnit 5 & Mockito in Code", "lld#testing": "Testable Design", "spring-boot#kafka": "Kafka in Code", "spring-boot#testing": "Testing"};   // topic names in the other guides
+// ---------- helpers ----------
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/`(.+?)`/g, "<code>$1</code>");
+const plain = s => String(s).replace(/\*\*|`/g, "");
+const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const store = { get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
+                set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const root = document.documentElement, stage = $("#stage"), side = $("#side"), q = $("#q");
+T.forEach((t, i) => { t.i = i; t.h = (212 + i * 47) % 360; });
+
+const LANG = {                                        // tiny highlighters: [comments, text, numbers, special, keywords]
+  java: [/\/\/[^\n]*|\/\*[\s\S]*?\*\//, /"""[\s\S]*?"""|"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)'/, /\b\d[\d_]*(?:\.\d+)?L?\b/, /@(?!interface)[A-Z]\w*/,
+         /@interface\b|\b(?:abstract|boolean|break|case|catch|class|continue|default|do|double|else|enum|extends|false|final|finally|for|if|implements|import|instanceof|int|interface|long|new|null|package|private|protected|public|record|return|static|super|switch|this|throw|throws|true|try|var|void|while)\b/],
+  prop: [/(?:^|(?<=\s))#[^\n]*/, /"[^"\n]*"|\$\{[^}\n]*\}/, /(?<=[=:]\s?)\d[\d.]*\b/, /\btrue\b|\bfalse\b/, /^[ \t]*[\w.\[\]-]+(?==|:(?:\s|$))/],
+  sh:   [/(?:^|(?<=\s))#[^\n]*/, /"[^"\n]*"|'[^'\n]*'/, /(?!)/, /(?<=\s)-{1,2}[A-Za-z][\w.\-]*/, /^[ \t]*(?:FROM|WORKDIR|COPY|USER|EXPOSE|ENTRYPOINT|curl|java|\.\/mvnw)\b|(?<=\s)java(?= -)/],
+  sql:  [/--[^\n]*/, /'[^'\n]*'/, /\b\d+\b/, /(?!)/, /\b(?:SELECT|FROM|WHERE|LIMIT|INSERT|INTO|VALUES|UPDATE|SET|DELETE|ON|CONFLICT|DO|NOTHING|BEGIN|COMMIT|FOR|SKIP|LOCKED|ORDER|INDEX|UNIQUE|AND|IN|IS|EXPLAIN|TEXT|TIMESTAMPTZ|CREATE|TABLE|PRIMARY|KEY|NOT|NULL|CHECK|GENERATED|BY|DEFAULT|AS|IDENTITY|BIGINT|VARCHAR|NUMERIC|INTEGER|UUID)\b/],
+  xml:  [/<!--[\s\S]*?-->/, /"[^"\n]*"/, /(?!)/, /(?!)/, /<\/?[\w.\-]+|\/?>/],
+  c:    [/\/\/[^\n]*|\/\*[\s\S]*?\*\//, /"(?:[^"\\\n]|\\.)*"|<\w[\w\/]*\.h>/, /\b\d+\b/, /^#\w+/, /\b(?:int|char|void|return|if|else|for|while|struct|sizeof)\b/],
+  redis: [/(?:^|(?<=\s))#[^\n]*/, /"[^"\n]*"/, /(?<=\s)\d+\b/, /(?!)/, /^[A-Z]{2,}\b/],
+  lua:  [/--[^\n]*/, /'[^'\n]*'/, /\b\d+\b/, /\b(?:KEYS|ARGV)\b/, /\b(?:if|then|else|end|return|local|and|or|not)\b/],
+  txt:  [/(?:^|(?<=\s))\/\/[^\n]*/, /(?!)/, /(?!)/, /(?!)/, /(?!)/],
+  http: [/(?!)/, /"[^"\n]*"/, /\b\d+(?:\.\d+)?\b/, /\b(?:GET|POST|PUT|PATCH|DELETE)\b|HTTP\/1\.1/, /^[A-Z][A-Za-z\-]+(?=: )/],
+};
+const LRE = Object.fromEntries(Object.entries(LANG).map(([k, a]) => [k, new RegExp(a.map(r => `(${r.source})`).join("|"), "gm")]));
+function hl(src, lang) {
+  const re = LRE[lang] || LRE.java; re.lastIndex = 0;
+  let out = "", last = 0, m;
+  while ((m = re.exec(src))) {
+    if (!m[0]) { re.lastIndex++; continue; }
+    out += esc(src.slice(last, m.index)); last = re.lastIndex;
+    out += `<i class="${m[1] ? "c" : m[2] ? "s" : m[3] ? "n" : m[4] ? "t" : "k"}">${esc(m[0])}</i>`;
+  }
+  return out + esc(src.slice(last));
+}
+// ---------- study items (drive the quiz and the flashcards) ----------
+const ITEMS = [], seen = new Set();
+function add(it) { const k = [it.ti, it.kind, it.cue, it.right].join("|"); if (!seen.has(k)) { seen.add(k); ITEMS.push(it); } }
+const QA = [];                                        // rows for the interview page
+T.forEach(t => t.s.forEach((sec, si) => sec.b.forEach(b => {
+  if (b.tb && b.tb.term) b.tb.rows.forEach(r => add({ ti: t.i, kind: b.tb.kind || "term", cue: plain(r[1]), right: plain(r[0]), front: plain(r[0]), back: plain(r[1]), k: b.tb.k || "Which one is this?" }));
+  if (b.terms) b.terms.forEach(([term, def]) => add({ ti: t.i, kind: "term", cue: plain(def), right: plain(term), front: plain(term), back: plain(def), k: "Which term is this?" }));
+  if (b.pat) add({ ti: t.i, kind: "pat", cue: plain(b.pat.use), right: b.pat.t, front: b.pat.t, back: plain(b.pat.use), k: "What would you use?" });
+  if (b.qa) b.qa.forEach(([ask, ans, lv]) => { QA.push({ ti: t.i, ask, ans, lv });
+    add({ ti: t.i, kind: "qa", cue: plain(ask), right: plain(ans), front: plain(ask), back: plain(ans), k: "Interview question" }); });
+})));
+T.forEach(t => (QUIZ[t.id] || []).forEach(([ask, right, ...wrong]) => add({ ti: t.i, kind: "mcq", cue: plain(ask), right: plain(right), wrong: wrong.map(plain), k: "Pick the best answer" })));
+const inTopic = (it, ti) => it.ti === ti;
+const count = ti => ITEMS.filter(it => it.kind !== "mcq" && inTopic(it, ti)).length;
+function qaList(rows, openQ) {
+  const w = el("div", "qas");
+  rows.forEach(([ask, ans, lv], i) => { const d = el("details", "qa", `<summary><span>${md(ask)}</span>${lv ? `<b class="lv">SDE-2</b>` : ""}</summary><p>${md(ans)}</p>`); d.open = i === openQ; w.append(d); });
+  return w;
+}
+
+// ---------- progress ----------
+let done = new Set(store.get("testing-revision-done", []));
+function showProgress() {
+  const n = T.filter(t => done.has(t.id)).length, m = $("#m-rev");
+  m.querySelector("b").textContent = `${n}/${T.length}`; m.querySelector("i").style.setProperty("--w", n / T.length * 100 + "%");
+  $("#best").textContent = "🔥 best " + store.get("testing-revision-best", 0);
+  $$("[data-topic]").forEach(e => e.classList.toggle("done", done.has(e.dataset.topic)));
+  $$(".hero .mark").forEach(b => { const on = done.has(b.dataset.id); b.classList.toggle("is", on); b.textContent = on ? "✓ Revised" : "Mark as revised"; });
+}
+function toggleDone(id, at) {
+  done.has(id) ? done.delete(id) : done.add(id);
+  store.set("testing-revision-done", [...done]); showProgress();
+  if (done.has(id) && at) { const r = at.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height / 2, done.size === T.length ? 60 : 18); }
+}
+function burst(x, y, n = 16) {
+  if (calm) return;
+  for (let i = 0; i < n; i++) {
+    const b = el("i", "bit"); b.style.cssText = `left:${x}px;top:${y}px;background:hsl(${Math.random() * 360} 80% 58%)`;
+    document.body.append(b);
+    const a = Math.random() * Math.PI * 2, d = 50 + Math.random() * 110;
+    b.animate([{ transform: "translate(0,0) rotate(0)", opacity: 1 },
+               { transform: `translate(${Math.cos(a) * d}px, ${Math.sin(a) * d + 60}px) rotate(${Math.random() * 540}deg)`, opacity: 0 }],
+              { duration: 700 + Math.random() * 500, easing: "cubic-bezier(.2,.8,.3,1)" }).onfinish = () => b.remove();
+  }
+}
+
+// ---------- rendering ----------
+function codeFig(src, cap, lang) {
+  const f = el("figure", "code"), c = el("figcaption", "", esc(cap || "Java")), b = el("button", "", "Copy");
+  b.onclick = () => { const ok = () => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy", 1200); };
+    navigator.clipboard ? navigator.clipboard.writeText(src).then(ok, () => b.textContent = "Select & copy") : (b.textContent = "Select & copy"); };
+  c.append(b); f.append(c, el("pre", "hid", hl(src, lang)));
+  return f;
+}
+function table(tb) {
+  const mono = tb.mono || [], wide = tb.hd.length > 1, lab = j => tb.hd.length > 2 && !tb.term && tb.hd[j] ? ` data-l="${esc(tb.hd[j])}"` : "";
+  const w = el("div", "tbl"), t = el("table", wide ? "stack" : "");
+  t.innerHTML = `<thead><tr>${tb.hd.map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>` + tb.rows.map(r => "<tr>" + r.map((v, j) =>
+    mono.includes(j) ? `<td${j ? ` class="wide"${lab(j)}` : ""}><code>${esc(v)}</code></td>`
+    : `<td${j ? ` class="wide"${lab(j)}` : ""}>${j && tb.term ? `<span class="hid">${md(v)}</span>` : md(v)}</td>`).join("") + "</tr>").join("") + "</tbody>";
+  w.append(t); return w;
+}
+const flowFig = (steps, cap) => el("figure", "flow", `<ol>${steps.map(x => `<li><span>${md(x)}</span></li>`).join("")}</ol>` + (cap ? `<figcaption>${md(cap)}</figcaption>` : ""));
+const sayFig = b => el("figure", "say" + (b.bad ? " bad" : ""), `<figcaption>${esc(b.cap || (b.bad ? "Weak answer" : "Sample answer"))}</figcaption><blockquote class="hid">${md(b.say)}</blockquote>`);
+function block(b) {
+  if (b.flow) return flowFig(b.flow, b.cap);
+  if (b.say) return sayFig(b);
+  if (b.p) return el("p", "", md(b.p));
+  if (b.note) return el("p", "note", md(b.note));
+  if (b.sub) return el("h4", "", md(b.sub));
+  if (b.ul) return el("ul", "", b.ul.map(x => `<li>${md(x)}</li>`).join(""));
+  if (b.ol) return el("ol", "", b.ol.map(x => `<li>${md(x)}</li>`).join(""));
+  if (b.code) return codeFig(b.code, b.cap, b.l);
+  if (b.qa) return qaList(b.qa, openQ);
+  if (b.tb) return table(b.tb);
+  if (b.terms) return el("dl", "terms", b.terms.map(([k, v]) => `<dt>${md(k)}</dt><dd><span class="hid">${md(v)}</span></dd>`).join(""));
+  if (b.pat) {
+    const p = b.pat, a = el("article", "pat");
+    a.append(el("h4", "", esc(p.t) + (p.for ? `<small>${esc(p.for)}</small>` : "")));
+    if (p.p) a.append(el("p", "", md(p.p)));
+    if (p.use) a.append(el("p", "use", `<b>Use case</b><span class="hid">${md(p.use)}</span>`));
+    if (p.ol) a.append(el("ol", "", p.ol.map(x => `<li>${md(x)}</li>`).join("")));
+    if (p.code) a.append(codeFig(p.code, p.cap, p.l));
+    return a;
+  }
+  return el("div");
+}
+const CREDIT = `<p class="credit">Designed by Priyanshu Chouhan</p><p class="credit" style="margin-top:8px;font-size:12px">This page uses Google Analytics and Microsoft Clarity to see how it is used. <button type="button" data-analytics-choices style="padding:0;border:0;background:none;color:var(--blue);font:inherit;font-weight:650;text-decoration:underline;cursor:pointer">Analytics choices</button></p>`;
+
+function renderSide(cur) {
+  side.innerHTML = `<a href="#" class="plain${cur === "home" ? " on" : ""}"><span class="no">▦</span>All topics</a>
+    <a href="#topic-map" class="plain${cur === "topic-map" ? " on" : ""}"><span class="no">→</span>Topic map</a>
+    <a href="#interview" class="plain${cur === "interview" ? " on" : ""}"><span class="no">Q</span>Interview Q&amp;A</a><hr>` +
+    T.map(t => `${t.g ? `<p class="lbl">${t.g}</p>` : ""}<a href="#${t.id}" class="hue${cur === t.id ? " on" : ""}" style="--h:${t.h}" data-topic="${t.id}">
+      <span class="no">${String(t.i + 1).padStart(2, "0")}</span>${esc(t.t)}<span class="tk">✓</span></a>`).join("");
+  const on = $("a.on", side); if (on && on.scrollIntoView) on.scrollIntoView({ block: "nearest" });
+}
+function renderHome() {
+  const w = el("div", "wrap"); w.style.maxWidth = "1100px";
+  w.append(el("p", "tip", "Pick a topic to revise it, then answer its interview questions out loud before opening them. Tick the circle once the topic sticks. <b>Hide answers</b> blurs every definition and code block so you can test yourself first. Questions tagged <b>SDE-2</b> go deeper: for SDE-1, know the others first. In the code, <b>// →</b> shows what a line prints."),
+    Object.assign(el("a", "btn jump", `${QA.length} interview questions →`), { href: "#interview" }));
+  const g = el("div", "grid");
+  T.forEach(t => {
+    const a = el("a", "tile hue"); a.href = "#" + t.id; a.dataset.topic = t.id; a.style.cssText = `--h:${t.h};--i:${t.i}`;
+    a.innerHTML = `<span class="no">${String(t.i + 1).padStart(2, "0")}</span><span class="t">${esc(t.t)}</span>
+      <span class="gist">${esc(t.gist)}</span><span class="meta">${count(t.i)} cards</span>`;
+    const tk = el("button", "tick", "✓"); tk.title = "Mark as revised"; tk.setAttribute("aria-label", `Mark ${t.t} as revised`);
+    tk.onclick = e => { e.preventDefault(); e.stopPropagation(); toggleDone(t.id, tk); };
+    a.append(tk); g.append(a);
+  });
+  w.append(g); w.insertAdjacentHTML("beforeend", CREDIT);
+  stage.replaceChildren(w); stage.className = ""; stage.scrollTop = 0;
+}
+let spy = null, openQ = -1;
+function renderTopic(t, jump) {
+  const w = el("div", "wrap");
+  w.append(Object.assign(el("a", "back", "← All topics"), { href: "#" }));
+  const hero = el("section", "hero");
+  hero.innerHTML = `<div class="txt"><div class="no">Topic ${String(t.i + 1).padStart(2, "0")} of ${T.length}</div><h2>${esc(t.t)}</h2><p>${esc(t.gist)}</p></div>
+    <div class="acts"><button class="btn mark" data-id="${t.id}"></button>${count(t.i) ? `<button class="btn" data-go="quiz">▶ Quiz</button><button class="btn" data-go="cards">Flashcards</button>` : ""}</div>`;
+  hero.onclick = e => { const b = e.target.closest("button"); if (!b) return;
+    b.dataset.go === "quiz" ? openGame() : b.dataset.go === "cards" ? openCards() : toggleDone(t.id, b); };
+  w.append(hero);
+  const chips = el("div", "chips"); w.append(chips);
+  t.s.forEach((sec, si) => {
+    const s = el("section", "sec"); s.id = "s-" + si;
+    s.append(el("h3", "", `<span>${si + 1}</span>${esc(sec.h)}`));
+    sec.b.forEach(b => s.append(block(b)));
+    w.append(s);
+    const c = el("button", "", esc(sec.h)); c.onclick = () => s.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" });
+    chips.append(c);
+  });
+  const prev = T[t.i - 1], next = T[t.i + 1], nav = el("div", "nav2");
+  nav.innerHTML = (prev ? `<a href="#${prev.id}"><small>← Previous</small>${esc(prev.t)}</a>` : "<span style='flex:1'></span>") +
+                  (next ? `<a class="next" href="#${next.id}"><small>Next →</small>${esc(next.t)}</a>` : `<a class="next" href="#"><small>Done →</small>All topics</a>`);
+  w.append(nav); w.insertAdjacentHTML("beforeend", CREDIT);
+  stage.replaceChildren(w); stage.className = "hue"; stage.style.setProperty("--h", t.h); stage.scrollTop = 0;
+  spy = () => { const top = stage.getBoundingClientRect().top + 70; let on = 0;
+    $$(".sec", w).forEach((s, i) => { if (s.getBoundingClientRect().top <= top) on = i; });
+    if (chips.children[on].classList.contains("on")) return;
+    [...chips.children].forEach((c, i) => c.classList.toggle("on", i === on));
+    chips.scrollLeft = chips.children[on].offsetLeft - 40; };
+  spy();
+  if (jump != null) { const s = $("#s-" + jump, w); if (s) { s.scrollIntoView({ block: "start" }); s.classList.add("flash"); setTimeout(() => s.classList.remove("flash"), 1400); } }
+}
+stage.addEventListener("scroll", () => spy && spy(), { passive: true });
+
+const GUIDES = { dsa: "DSA", sql: "SQL", "spring-boot": "Spring Boot", hld: "HLD", lld: "LLD", java: "Java", os: "Operating Systems", networks: "Networks", dbms: "DBMS", hr: "HR", microservices: "Microservices", testing: "Testing" };
+let only = "all";
+function renderMap() {
+  const w = el("div", "wrap"), n = [0, 0];
+  const secs = MAP.map(([cat, o], i) => {
+    const rows = Object.entries(o).map(([k, v]) => { const [g, id] = k.split("#"), names = v.split("|"); n[id ? 1 : 0] += names.length;
+      const t = id ? null : T.find(x => x.id === g);
+      return { ext: !!id, names, href: id ? `../${g}-quick-revision/#${id}` : "#" + g, to: id ? GUIDES[g] + ": " + TITLES[k] : t.t }; })
+      .filter(x => only === "all" || x.ext === (only === "other"));
+    if (!rows.length) return null;
+    const s = el("section", "sec hue", `<h3><span>${i + 1}</span>${esc(cat)}</h3>`); s.style.setProperty("--h", (212 + i * 47) % 360);
+    s.append(el("dl", "terms map", rows.map(x => `<dt><a href="${x.href}"${x.ext ? ' class="ext"' : ""}>${esc(x.to)}${x.ext ? " ↗" : ""}</a></dt><dd>${x.names.map(esc).join(", ")}</dd>`).join("")));
+    return s;
+  }).filter(Boolean);
+  w.append(el("h2", "view", "Topic map"), el("p", "tip", `${n[0] + n[1]} topics for software testing. <b>${n[0]}</b> are explained in this guide. The other <b>${n[1]}</b> are already in a sister guide, so they are linked and not repeated here.`));
+  const f = el("div", "filter");
+  [["all", "All"], ["here", "In this guide"], ["other", "In other guides"]].forEach(([k, label]) => { const b = el("button", k === only ? "on" : "", label); b.onclick = () => { only = k; renderMap(); }; f.append(b); });
+  w.append(f, ...secs);
+  const keep = stage.dataset.view === "topic-map" ? stage.scrollTop : 0;
+  stage.replaceChildren(w); stage.className = ""; stage.scrollTop = keep;
+}
+let level = "all";
+function renderInterview() {
+  const w = el("div", "wrap");
+  w.append(el("h2", "view", "Interview questions"), el("p", "tip", `${QA.length} questions. Say your answer out loud first, then tap to compare.`));
+  const lv = { all: x => true, one: x => !x.lv, two: x => x.lv }, f = el("div", "filter");
+  [["all", "All"], ["one", "SDE-1"], ["two", "SDE-2"]].forEach(([k, label]) => { const b = el("button", k === level ? "on" : "", `${label} ${QA.filter(lv[k]).length}`); b.onclick = () => { level = k; renderInterview(); }; f.append(b); });
+  w.append(f);
+  T.forEach(t => {
+    const rows = QA.filter(x => x.ti === t.i && lv[level](x)); if (!rows.length) return;
+    const s = el("section", "sec hue", `<h3><span>${t.i + 1}</span><a href="#${t.id}">${esc(t.t)}</a></h3>`); s.style.setProperty("--h", t.h);
+    s.append(qaList(rows.map(x => [x.ask, x.ans, x.lv]))); w.append(s);
+  });
+  stage.replaceChildren(w); stage.className = ""; stage.scrollTop = 0;
+}
+
+// ---------- search ----------
+const INDEX = [];
+T.forEach(t => t.s.forEach((sec, si) => {
+  const put = (s, qi) => INDEX.push({ ti: t.i, si, qi, text: plain(s) });
+  put(sec.h);
+  sec.b.forEach(b => {
+    if (b.p) put(b.p); if (b.note) put(b.note); if (b.say) put(b.say); if (b.flow) put(b.flow.join(" → ")); if (b.sub) put(b.sub);
+    (b.ul || b.ol || []).forEach(x => put(x));
+    if (b.terms) b.terms.forEach(([k, v]) => put(k + ": " + v));
+    if (b.tb) b.tb.rows.forEach(r => put(r.join("  ·  ")));
+    if (b.pat) { put(b.pat.t + (b.pat.for ? " (" + b.pat.for + ")" : "") + (b.pat.p ? ": " + b.pat.p : "")); if (b.pat.use) put("Use case: " + b.pat.use); (b.pat.ol || []).forEach(x => put(x)); }
+    if (b.qa) b.qa.forEach(([k, v], i) => put(k + " " + v, i));
+  });
+}));
+function renderSearch(term) {
+  const w = el("div", "wrap"), low = term.toLowerCase();
+  const hits = INDEX.filter(x => x.text.toLowerCase().includes(low));
+  w.append(el("h2", "view", `${hits.length} match${hits.length === 1 ? "" : "es"}`),
+           el("p", "tip", hits.length ? "Tap a result to jump to that section." : "Nothing matches that search. Try a shorter word."));
+  hits.slice(0, 80).forEach(x => {
+    const t = T[x.ti], i = x.text.toLowerCase().indexOf(low), from = Math.max(0, i - 60);
+    const snip = (from ? "…" : "") + esc(x.text.slice(from, i)) + "<mark>" + esc(x.text.slice(i, i + term.length)) + "</mark>" + esc(x.text.slice(i + term.length, i + term.length + 120));
+    const b = el("button", "hit hue", `<small>${esc(t.t)} · ${esc(t.s[x.si].h)}</small>${snip}`); b.style.setProperty("--h", t.h);
+    b.onclick = () => { q.value = ""; pending = x.si; openQ = x.qi ?? -1; location.hash === "#" + t.id ? route() : (location.hash = t.id); };
+    w.append(b);
+  });
+  if (hits.length > 80) w.append(el("p", "tip", `Showing the first 80 of ${hits.length}.`));
+  stage.replaceChildren(w); stage.className = ""; stage.scrollTop = 0;
+}
+
+// ---------- routing ----------
+let pending = null, current = null;
+const VIEWS = { "topic-map": renderMap, interview: renderInterview };
+function route() {
+  const id = decodeURIComponent(location.hash.slice(1)), t = T.find(x => x.id === id), term = q.value.trim();
+  spy = null;
+  const view = term ? "search" : t ? t.id : VIEWS[id] ? id : "home";
+  if (view === "search") renderSearch(term); else if (t) renderTopic(t, pending); else (VIEWS[view] || renderHome)();
+  stage.dataset.view = view; pending = null; openQ = -1; current = t || null;
+  renderSide(term ? "" : view); showProgress();
+  $("#t-home").classList.toggle("on", view !== "topic-map"); $("#t-bigo").classList.toggle("on", view === "topic-map");
+  $("#bigo").classList.toggle("on", view === "topic-map"); $("#iq").classList.toggle("on", view === "interview");
+  if (t) store.set("testing-revision-last", t.id);
+}
+addEventListener("hashchange", route);
+q.addEventListener("input", route);
+$("#brand").onclick = () => { q.value = ""; location.hash ? (location.hash = "") : route(); };
+[["#bigo", "topic-map"], ["#iq", "interview"]].forEach(([b, v]) => $(b).onclick = () => { q.value = ""; location.hash = location.hash === "#" + v ? "" : v; });
+
+// ---------- hide answers ----------
+function setRecall(on) {
+  document.body.classList.toggle("recall", on);
+  $$(".hid.shown").forEach(e => e.classList.remove("shown"));
+  $("#recall").classList.toggle("on", on); $("#recall").textContent = on ? "Show answers" : "Hide answers";
+  const t = $("#t-hide"); t.classList.toggle("on", on); t.setAttribute("aria-pressed", on); t.querySelector("span").textContent = on ? "Show" : "Hide";
+}
+$("#recall").onclick = () => setRecall(!document.body.classList.contains("recall"));
+stage.addEventListener("click", e => { if (!document.body.classList.contains("recall")) return;
+  const h = e.target.closest(".hid:not(.shown)"); if (h) h.classList.add("shown"); });
+
+// ---------- theme ----------
+root.dataset.theme = store.get("testing-revision-theme", null) || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+$("#theme").onclick = () => { root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark"; store.set("testing-revision-theme", root.dataset.theme); };
+
+// ---------- quiz ----------
+const game = $("#game"), gBody = $("#g-body"), gTopic = $("#g-topic"), cards = $("#cards"), cBody = $("#c-body"), cTopic = $("#c-topic");
+const topicOpts = `<option value="-1">All topics</option>` + T.filter(t => count(t.i)).map(t => `<option value="${t.i}">${String(t.i + 1).padStart(2, "0")} · ${esc(t.t)}</option>`).join("");
+gTopic.innerHTML = cTopic.innerHTML = topicOpts;
+cTopic.insertAdjacentHTML("afterbegin", `<option value="-2">Interview questions only</option>`);
+const poolFor = sel => ITEMS.filter(it => sel === -2 ? it.kind === "qa" : sel < 0 || inTopic(it, sel));
+const ROUND = 10;
+let G = null;
+function startGame() {
+  const pool = shuffle(poolFor(+gTopic.value).filter(it => it.kind !== "qa"));
+  G = { list: pool.slice(0, Math.min(ROUND, pool.length)), i: 0, score: 0, streak: 0, locked: false };
+  ask();
+}
+function options(it) {
+  if (it.wrong) return shuffle([it.right, ...it.wrong]);
+  const same = k => k.toLowerCase() === it.right.toLowerCase();
+  const uniq = list => [...new Set(list.map(x => x.right))].filter(k => !same(k));
+  let near = uniq(ITEMS.filter(x => x.kind === it.kind && x.ti === it.ti));
+  const far = uniq(ITEMS.filter(x => x.kind === it.kind)).filter(k => !near.includes(k));
+  const wrong = [...new Set([...shuffle(near), ...shuffle(far), ...shuffle(uniq(ITEMS.filter(x => x.ti === it.ti && x.kind !== "qa")))])].slice(0, 3);
+  return shuffle([it.right, ...wrong]);
+}
+function ask() {
+  const it = G.list[G.i]; G.locked = false;
+  $("#g-score").textContent = `${G.score}/${G.list.length}`; $("#g-streak").textContent = "🔥 " + G.streak;
+  $("#g-bar").style.setProperty("--w", G.i / G.list.length * 100 + "%");
+  gBody.innerHTML = `<p class="g-kicker">${esc(it.k)} · ${esc(T[it.ti].t)}</p><p class="g-cue${it.cue.length > 70 ? " long" : ""}">${esc(it.cue)}</p><div class="g-opts"></div><div class="g-foot"><p></p></div>`;
+  options(it).forEach((o, i) => { const b = el("button", "", `<kbd>${i + 1}</kbd><span class="q-${it.kind}">${esc(o)}</span>`); b.style.setProperty("--i", i);
+    b.onclick = () => answer(b, o, it); $(".g-opts", gBody).append(b); });
+}
+function answer(btn, o, it) {
+  if (G.locked) return; G.locked = true;
+  const ok = o === it.right; $$(".g-opts button", gBody).forEach(b => { b.disabled = true; if (b.querySelector("span").textContent === it.right) b.classList.add("right"); });
+  if (ok) { G.score++; G.streak++; const r = btn.getBoundingClientRect(); burst(r.left + 40, r.top + r.height / 2, 10);
+            if (G.streak > store.get("testing-revision-best", 0)) { store.set("testing-revision-best", G.streak); showProgress(); } }
+  else { btn.classList.add("wrong"); G.streak = 0; }
+  $("#g-score").textContent = `${G.score}/${G.list.length}`; $("#g-streak").textContent = "🔥 " + G.streak;
+  const foot = $(".g-foot", gBody); foot.querySelector("p").innerHTML = ok ? "<b>Correct.</b>" : `The answer is <b>${esc(it.right)}</b>.`;
+  const next = el("button", "btn primary", G.i + 1 < G.list.length ? "Next →" : "See result"); next.onclick = step; foot.append(next); next.focus();
+}
+function step() { ++G.i < G.list.length ? ask() : finish(); }
+function finish() {
+  $("#g-bar").style.setProperty("--w", "100%");
+  const pct = G.score / G.list.length, msg = pct === 1 ? "Perfect round." : pct >= .8 ? "Strong recall." : pct >= .5 ? "Getting there. Revise and retry." : "Read the topic once more, then retry.";
+  gBody.innerHTML = `<div class="g-end"><p class="g-kicker">Round complete</p><div class="big">${G.score}/${G.list.length}</div><p>${msg}</p><button class="btn primary">Play again</button></div>`;
+  $("button", gBody).onclick = startGame;
+  if (pct >= .8) { const r = game.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + 120, 40); }
+}
+function openGame() { gTopic.value = current && count(current.i) ? current.i : -1; startGame(); game.showModal(); }
+gTopic.onchange = startGame;
+$("#play").onclick = openGame; $("#g-close").onclick = () => game.close();
+
+// ---------- flashcards ----------
+let C = null;
+function startCards() {
+  const list = shuffle(poolFor(+cTopic.value).filter(it => it.kind !== "mcq"));
+  C = { queue: list, total: list.length, known: 0, busy: false }; showCard();
+}
+function showCard() {
+  $("#c-count").textContent = `${C.known}/${C.total}`; $("#c-bar").style.setProperty("--w", C.total ? C.known / C.total * 100 + "%" : "0%");
+  const it = C.queue[0];
+  if (!it) { cBody.innerHTML = `<div class="g-end"><p class="g-kicker">Deck complete</p><div class="big">${C.known}/${C.total}</div><p>Every card sorted into “got it”.</p><button class="btn primary">Go again</button></div>`;
+             $("button", cBody).onclick = startCards; const r = cards.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + 120, 30); return; }
+  const kick = it.kind === "qa" ? it.k : it.kind === "pat" ? "When do you use it?" : "Define";
+  cBody.innerHTML = `<button class="fc" aria-label="Flip card"><div class="fc-in">
+      <div class="fc-face"><small>${esc(kick)} · ${esc(T[it.ti].t)}</small><b class="${it.front.length > 70 ? "long" : ""}">${esc(it.front)}</b><small>tap to flip</small></div>
+      <div class="fc-face rear"><small>Answer</small><b class="q-${it.kind}${it.back.length > 40 ? " long" : ""}">${esc(it.back)}</b><small>${esc(it.front)}</small></div></div></button>
+    <div class="fc-acts"><button class="btn again">← Again</button><button class="btn got">Got it →</button></div>
+    <p class="fc-tip">Tap the card to flip. Swipe right if you knew it, left to see it again.</p>`;
+  const fc = $(".fc", cBody); let sx = null, dx = 0;
+  $(".again", cBody).onclick = () => rate(false); $(".got", cBody).onclick = () => rate(true);
+  fc.onpointerdown = e => { sx = e.clientX; dx = 0; fc.setPointerCapture && fc.setPointerCapture(e.pointerId); };
+  fc.onpointermove = e => { if (sx == null) return; dx = e.clientX - sx; fc.style.transform = `translateX(${dx}px) rotate(${dx / 22}deg)`; fc.style.opacity = 1 - Math.min(Math.abs(dx) / 320, .6); };
+  fc.onpointerup = fc.onpointercancel = () => { if (sx == null) return; const d = dx; sx = null; fc.style.transform = ""; fc.style.opacity = "";
+    Math.abs(d) > 70 ? rate(d > 0) : Math.abs(d) <= 8 && flip(); };
+}
+function flip() { const fc = $(".fc", cBody); if (!fc) return; fc.classList.toggle("flip"); fc.classList.remove("turn"); void fc.offsetWidth; fc.classList.add("turn"); }
+function rate(knew) {
+  if (C.busy || !C.queue.length) return; C.busy = true;
+  const it = C.queue.shift(); knew ? C.known++ : C.queue.push(it);
+  const fc = $(".fc", cBody); fc.style.transition = "transform .22s, opacity .22s"; fc.style.transform = `translateX(${knew ? 260 : -260}px) rotate(${knew ? 12 : -12}deg)`; fc.style.opacity = 0;
+  setTimeout(() => { C.busy = false; showCard(); }, calm ? 0 : 230);
+}
+function openCards() { cTopic.value = current && count(current.i) ? current.i : -1; startCards(); cards.showModal(); }
+cTopic.onchange = startCards;
+$("#flash").onclick = openCards; $("#c-close").onclick = () => cards.close();
+
+// ---------- bottom tabs (phones) ----------
+$("#t-home").onclick = () => $("#brand").click();
+$("#t-bigo").onclick = () => { q.value = ""; location.hash === "#topic-map" ? route() : (location.hash = "topic-map"); };
+$("#t-cards").onclick = openCards; $("#t-quiz").onclick = openGame; $("#t-hide").onclick = () => $("#recall").click();
+
+// ---------- keys ----------
+addEventListener("keydown", e => {
+  const typing = /INPUT|SELECT|TEXTAREA/.test(e.target.tagName);
+  if (game.open) { if (!typing && /^[1-4]$/.test(e.key)) { const b = $$(".g-opts button", gBody)[e.key - 1]; if (b && !b.disabled) b.click(); } return; }
+  if (cards.open) { if (typing) return;
+    if (e.key === "ArrowRight") rate(true); else if (e.key === "ArrowLeft") rate(false); else if (e.key === " " || e.key === "Enter") { e.preventDefault(); flip(); } return; }
+  if (e.key === "/" && !typing) { e.preventDefault(); q.focus(); }
+  else if (e.key === "Escape" && e.target === q) { q.value = ""; route(); q.blur(); }
+  else if (!typing && current && (e.key === "ArrowRight" || e.key === "ArrowLeft")) { const n = T[current.i + (e.key === "ArrowRight" ? 1 : -1)]; if (n) location.hash = n.id; }
+});
+route();
+</script>
+</body>
+</html>
